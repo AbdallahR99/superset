@@ -14,7 +14,6 @@
 # KIND, either express or implied.  See the License for the
 # specific language governing permissions and limitations
 # under the License.
-# Licensed to the Apache Software Foundation (ASF) under one
 
 # Translations template for Superset.
 # Copyright (C) 2026 Superset
@@ -26,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Superset VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-23 15:13+0530\n"
+"POT-Creation-Date: 2026-12-14 06:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -132,7 +131,7 @@ msgstr ""
 msgid "\"%s\" is now the system default theme"
 msgstr ""
 
-#, python-format
+#, no-python-format
 msgid "% calculation"
 msgstr ""
 
@@ -152,7 +151,7 @@ msgstr ""
 msgid "% of grand total"
 msgstr ""
 
-#, python-format
+#, no-python-format
 msgid "% of parent"
 msgstr ""
 
@@ -160,7 +159,7 @@ msgstr ""
 msgid "% of row total"
 msgstr ""
 
-#, python-format
+#, no-python-format
 msgid "% of total"
 msgstr ""
 
@@ -291,7 +290,15 @@ msgid "%s %s"
 msgstr ""
 
 #, python-format
+msgid "%s (Bot installation required)"
+msgstr ""
+
+#, python-format
 msgid "%s (Draft)"
+msgstr ""
+
+#, python-format
+msgid "%s (Unavailable)"
 msgstr ""
 
 #, python-format
@@ -395,6 +402,10 @@ msgid "%s chart updated"
 msgid_plural "%s charts updated"
 msgstr[0] ""
 msgstr[1] ""
+
+#, python-format
+msgid "%s color"
+msgstr ""
 
 #, python-format
 msgid "%s column"
@@ -565,6 +576,10 @@ msgid "%s semantic view(s) failed to add: %s"
 msgstr ""
 
 #, python-format
+msgid "%s series · %s customized"
+msgstr ""
+
+#, python-format
 msgid "%s tab selected"
 msgstr ""
 
@@ -578,6 +593,10 @@ msgstr ""
 
 #, python-format
 msgid "%s%s"
+msgstr ""
+
+#, python-format
+msgid "%s-%s of %s"
 msgstr ""
 
 msgid "(Removed)"
@@ -976,7 +995,13 @@ msgstr ""
 msgid "A comma-separated list of schemas that files are allowed to upload to."
 msgstr ""
 
+msgid "A configured Teams destination key is required"
+msgstr ""
+
 msgid "A dashboard filter or display control has incompatible semantic selections. Dynamic group-by is unsupported on versioned semantic views; remove this chart from that control's scope. For other filters or controls, reset and reselect fields or saved values. If it targets another semantic view, remove this chart from its scope."
+msgstr ""
+
+msgid "A dashboard is embedded widget by widget: your application renders each saved widget with @apache-superset/widgets, inside a SupersetProvider."
 msgstr ""
 
 msgid "A database operation failed. Test the destination database connection and check its credentials and permissions. If it still fails, contact an administrator with the reference below."
@@ -1113,6 +1138,9 @@ msgstr ""
 msgid "A saved query with this name already exists"
 msgstr ""
 
+msgid "A saved widget is a copy taken when it was saved. After editing a widget here, update its saved copy from the widget menu, and save the dashboard so it remembers the ids."
+msgstr ""
+
 msgid "A semantic query filter is invalid. Check its operator and values, then try again."
 msgstr ""
 
@@ -1230,6 +1258,9 @@ msgstr ""
 msgid "Access"
 msgstr ""
 
+msgid "Access & ownership"
+msgstr ""
+
 msgid "Access token"
 msgstr ""
 
@@ -1273,6 +1304,14 @@ msgid "Adaptive formatting"
 msgstr ""
 
 msgid "Add"
+msgstr ""
+
+#, python-format
+msgid "Add %s"
+msgstr ""
+
+#, python-format
+msgid "Add %s override"
 msgstr ""
 
 #, python-format
@@ -1331,6 +1370,9 @@ msgid "Add a new tab"
 msgstr ""
 
 msgid "Add a new tab to create SQL Query"
+msgstr ""
+
+msgid "Add a series override…"
 msgstr ""
 
 msgid "Add additional custom parameters"
@@ -1399,6 +1441,9 @@ msgstr ""
 msgid "Add extra connection information."
 msgstr ""
 
+msgid "Add field"
+msgstr ""
+
 msgid "Add filter"
 msgstr ""
 
@@ -1464,7 +1509,13 @@ msgstr ""
 msgid "Add sheet"
 msgstr ""
 
+msgid "Add slide"
+msgstr ""
+
 msgid "Add subgroup"
+msgstr ""
+
+msgid "Add tab"
 msgstr ""
 
 msgid "Add tag to entities"
@@ -2406,10 +2457,7 @@ msgstr ""
 msgid "Archived by"
 msgstr ""
 
-msgid ""
-"Archived charts and dashboards may still depend on this dataset, including "
-"assets you cannot view. Archiving or permanently deleting this dataset can "
-"prevent those assets from working after they are recovered."
+msgid "Archived charts and dashboards may still depend on this dataset, including assets you cannot view. Archiving or permanently deleting this dataset can prevent those assets from working after they are recovered."
 msgstr ""
 
 msgid "Archived items must be recovered before they can be opened."
@@ -2737,6 +2785,9 @@ msgstr ""
 msgid "Before"
 msgstr ""
 
+msgid "Below minimum sample size"
+msgstr ""
+
 msgid "Big Number"
 msgstr ""
 
@@ -2855,6 +2906,9 @@ msgstr ""
 msgid "Bucket break points"
 msgstr ""
 
+msgid "Building Blocks"
+msgstr ""
+
 msgid "Bulk select"
 msgstr ""
 
@@ -2877,6 +2931,9 @@ msgid "By key: use column names as sorting key"
 msgstr ""
 
 msgid "By key: use row names as sorting key"
+msgstr ""
+
+msgid "By saved id"
 msgstr ""
 
 msgid "By value: use metric values as sorting key"
@@ -3077,6 +3134,9 @@ msgstr ""
 msgid "Captcha"
 msgstr ""
 
+msgid "Carousel slides"
+msgstr ""
+
 msgid "Cartodiagram"
 msgstr ""
 
@@ -3236,6 +3296,9 @@ msgid "Changes saved."
 msgstr ""
 
 msgid "Changes the sort value of the items in the legend only"
+msgstr ""
+
+msgid "Changes were made here before this dashboard had finished loading, so the saved version was not loaded over them."
 msgstr ""
 
 msgid "Changing one or more of these dashboards is forbidden"
@@ -3691,6 +3754,10 @@ msgstr ""
 msgid "Click to cancel sorting"
 msgstr ""
 
+#, python-format
+msgid "Click to clear this widget's own selection: %s."
+msgstr ""
+
 msgid "Click to edit"
 msgstr ""
 
@@ -3796,6 +3863,9 @@ msgid "Collapse settings"
 msgstr ""
 
 msgid "Collapse tab content"
+msgstr ""
+
+msgid "Collapse widget"
 msgstr ""
 
 msgid "Color"
@@ -4254,6 +4324,9 @@ msgstr ""
 msgid "Contains text (ILIKE %x%)"
 msgstr ""
 
+msgid "Content"
+msgstr ""
+
 msgid "Content and permissions"
 msgstr ""
 
@@ -4340,6 +4413,9 @@ msgstr ""
 msgid "Copy permalink to clipboard"
 msgstr ""
 
+msgid "Copy properties as JSON"
+msgstr ""
+
 msgid "Copy query"
 msgstr ""
 
@@ -4389,6 +4465,9 @@ msgstr ""
 msgid "Could not automatically fetch: %s. This is often blocked by the remote server (CORS); copy its contents in manually instead."
 msgstr ""
 
+msgid "Could not change dashboard publication. Refresh to check its status, then try again."
+msgstr ""
+
 #, python-format
 msgid "Could not check which charts and dashboards depend on the selected %s. Archiving them may make charts unavailable."
 msgstr ""
@@ -4402,6 +4481,9 @@ msgstr ""
 
 #, python-format
 msgid "Could not connect to database: \"%(database)s\""
+msgstr ""
+
+msgid "Could not enrich the controls for this widget; showing the default form. See the server logs for details."
 msgstr ""
 
 msgid "Could not fetch all saved charts"
@@ -4682,6 +4764,9 @@ msgstr ""
 msgid "Custom fields not available in aggregated heatmap cells"
 msgstr ""
 
+msgid "Custom metric…"
+msgstr ""
+
 msgid "Custom time filter plugin"
 msgstr ""
 
@@ -4871,6 +4956,9 @@ msgstr ""
 msgid "Dashboard native filters could not be patched."
 msgstr ""
 
+msgid "Dashboard outline"
+msgstr ""
+
 msgid "Dashboard parameters are invalid."
 msgstr ""
 
@@ -4880,11 +4968,17 @@ msgstr ""
 msgid "Dashboard properties updated"
 msgstr ""
 
+msgid "Dashboard published"
+msgstr ""
+
 msgid "Dashboard renamed"
 msgstr ""
 
 #, python-format
 msgid "Dashboard renamed to '%s'"
+msgstr ""
+
+msgid "Dashboard saved"
 msgstr ""
 
 msgid "Dashboard scheme"
@@ -4899,6 +4993,9 @@ msgstr ""
 msgid "Dashboard title"
 msgstr ""
 
+msgid "Dashboard unpublished"
+msgstr ""
+
 #, python-format
 msgid "Dashboard updated %s"
 msgstr ""
@@ -4908,6 +5005,12 @@ msgid "Dashboard updated: %s"
 msgstr ""
 
 msgid "Dashboard usage"
+msgstr ""
+
+msgid "Dashboard v2"
+msgstr ""
+
+msgid "Dashboard v2 could not be saved."
 msgstr ""
 
 msgid "Dashboards"
@@ -5745,6 +5848,9 @@ msgstr ""
 msgid "Discard"
 msgstr ""
 
+msgid "Discard my changes and reload"
+msgstr ""
+
 msgid "Discard the value transform?"
 msgstr ""
 
@@ -5903,6 +6009,18 @@ msgstr ""
 
 #, python-format
 msgid "Drag %s folder"
+msgstr ""
+
+msgid "Drag a Filter widget in from the panel."
+msgstr ""
+
+msgid "Drag a widget from the panel, or click one to place it."
+msgstr ""
+
+msgid "Drag a widget here from the panel."
+msgstr ""
+
+msgid "Drag a widget here to start the first slide."
 msgstr ""
 
 msgid "Drag and drop components and charts to the dashboard"
@@ -6226,6 +6344,12 @@ msgstr ""
 msgid "Editor"
 msgstr ""
 
+msgid "Editor panel"
+msgstr ""
+
+msgid "Editor panel views"
+msgstr ""
+
 msgid "Editors"
 msgstr ""
 
@@ -6276,6 +6400,15 @@ msgid "Embed code"
 msgstr ""
 
 msgid "Embed dashboard"
+msgstr ""
+
+msgid "Embed this dashboard"
+msgstr ""
+
+msgid "Embed widget"
+msgstr ""
+
+msgid "Embed with Widget SDK"
 msgstr ""
 
 msgid "Embedded authentication failed. The guest token may exceed the request-header size limit. Reduce the token payload; large inline RLS lists can be replaced with an entitlements-table lookup."
@@ -6795,6 +6928,9 @@ msgstr ""
 msgid "Expand settings"
 msgstr ""
 
+msgid "Expand widget"
+msgstr ""
+
 msgid "Expected geographic query data to be a list of records"
 msgstr ""
 
@@ -7290,6 +7426,10 @@ msgstr ""
 msgid "Filter by"
 msgstr ""
 
+#, python-format
+msgid "Filter by %s"
+msgstr ""
+
 msgid "Filter charts"
 msgstr ""
 
@@ -7339,6 +7479,14 @@ msgid "Filter version history"
 msgstr ""
 
 msgid "Filter your charts"
+msgstr ""
+
+#, python-format
+msgid "Filtered by another widget: %s"
+msgstr ""
+
+#, python-format
+msgid "Filtered by another widget: %s. Click to clear this widget's own selection: %s."
 msgstr ""
 
 msgid "Filters"
@@ -7552,6 +7700,9 @@ msgid "Forgot password"
 msgstr ""
 
 msgid "Forgot password?"
+msgstr ""
+
+msgid "Form"
 msgstr ""
 
 msgid "Form data not found in cache, reverting to chart metadata."
@@ -7779,6 +7930,9 @@ msgstr ""
 msgid "Group Key"
 msgstr ""
 
+msgid "Group a dimension first"
+msgstr ""
+
 msgid "Group by"
 msgstr ""
 
@@ -7879,6 +8033,9 @@ msgstr ""
 msgid "Hide password."
 msgstr ""
 
+msgid "Hide the editor panel"
+msgstr ""
+
 msgid "Hides the Line for the time series"
 msgstr ""
 
@@ -7898,6 +8055,9 @@ msgid "Histogram"
 msgstr ""
 
 msgid "Histogram is not yet supported on semantic views. Use a Bar or Table chart with an explicit count metric."
+msgstr ""
+
+msgid "History"
 msgstr ""
 
 msgid "Hive requires a partition filter for this table. Add a filter on the partition column, or a time range on a column with a working partition mapping, and try again."
@@ -8174,6 +8334,9 @@ msgstr ""
 msgid "Initial tree depth"
 msgstr ""
 
+msgid "Inline"
+msgstr ""
+
 msgid "Inner Radius"
 msgstr ""
 
@@ -8228,6 +8391,9 @@ msgstr ""
 msgid "Inside top right"
 msgstr ""
 
+msgid "Install the notification bot in the approved team before delivery. You can save this alert, but delivery requires an active installation."
+msgstr ""
+
 msgid "Intensity"
 msgstr ""
 
@@ -8238,6 +8404,9 @@ msgid "Intensity Radius is the radius at which the weight is distributed"
 msgstr ""
 
 msgid "Intensity is the value multiplied by the weight to obtain the final weight"
+msgstr ""
+
+msgid "Interactive grid"
 msgstr ""
 
 msgid "Internal"
@@ -8278,6 +8447,12 @@ msgstr ""
 
 #, python-format
 msgid "Invalid SQL: %(error)s"
+msgstr ""
+
+msgid "Invalid Teams deployment configuration"
+msgstr ""
+
+msgid "Invalid Teams recipient configuration"
 msgstr ""
 
 #, python-format
@@ -9040,6 +9215,9 @@ msgstr ""
 msgid "Loading..."
 msgstr ""
 
+msgid "Loading…"
+msgstr ""
+
 msgid "Local"
 msgstr ""
 
@@ -9596,6 +9774,10 @@ msgstr ""
 msgid "Minimum radius size of the circle, in pixels. As the zoom level changes, this insures that the circle respects this minimum radius."
 msgstr ""
 
+#, python-format
+msgid "Minimum sample size: %s"
+msgstr ""
+
 msgid "Minimum threshold in percentage points for showing labels."
 msgstr ""
 
@@ -9699,6 +9881,14 @@ msgstr ""
 msgid "MotherDuck token"
 msgstr ""
 
+#, python-format
+msgid "Move %s down"
+msgstr ""
+
+#, python-format
+msgid "Move %s up"
+msgstr ""
+
 msgid "Move group left"
 msgstr ""
 
@@ -9709,6 +9899,14 @@ msgid "Move icon"
 msgstr ""
 
 msgid "Move mapping to this column →"
+msgstr ""
+
+#, python-format
+msgid "Move metric %s down"
+msgstr ""
+
+#, python-format
+msgid "Move metric %s up"
 msgstr ""
 
 msgid "Move only"
@@ -9961,6 +10159,9 @@ msgstr ""
 msgid "No applied filters"
 msgstr ""
 
+msgid "No approved Teams destinations are configured. Contact your administrator."
+msgstr ""
+
 msgid "No archived items"
 msgstr ""
 
@@ -10049,6 +10250,9 @@ msgstr ""
 msgid "No filters or customizations created yet"
 msgstr ""
 
+msgid "No filters yet"
+msgstr ""
+
 msgid "No form settings were maintained"
 msgstr ""
 
@@ -10070,10 +10274,16 @@ msgstr ""
 msgid "No mapping"
 msgstr ""
 
+msgid "No matching datasets"
+msgstr ""
+
 msgid "No matching records found"
 msgstr ""
 
 msgid "No matching results found"
+msgstr ""
+
+msgid "No matching widgets"
 msgstr ""
 
 msgid "No multilayer deck.gl charts are currently added to this dashboard."
@@ -10126,6 +10336,9 @@ msgstr ""
 msgid "No saved version to preview"
 msgstr ""
 
+msgid "No saved versions yet."
+msgstr ""
+
 msgid "No selection modes are available for this control."
 msgstr ""
 
@@ -10140,6 +10353,9 @@ msgstr ""
 
 #, python-format
 msgid "No semantic views were deleted because other assets depend on %s."
+msgstr ""
+
+msgid "No series available to customize yet."
 msgstr ""
 
 msgid "No sort (original order)"
@@ -10256,6 +10472,9 @@ msgstr ""
 msgid "Not available while editing. Save or discard your changes to export."
 msgstr ""
 
+msgid "Not available yet"
+msgstr ""
+
 msgid "Not currently mapped to the partition column."
 msgstr ""
 
@@ -10281,6 +10500,12 @@ msgstr ""
 msgid "Not previewed yet"
 msgstr ""
 
+msgid "Not saved yet"
+msgstr ""
+
+msgid "Not saved:"
+msgstr ""
+
 msgid "Not set"
 msgstr ""
 
@@ -10290,10 +10515,32 @@ msgstr ""
 msgid "Not up to date"
 msgstr ""
 
+#, python-format
+msgid "Nothing here is called “%s”."
+msgstr ""
+
 msgid "Nothing here yet"
 msgstr ""
 
+msgid "Nothing in this carousel yet"
+msgstr ""
+
+msgid "Nothing in this tab yet"
+msgstr ""
+
+msgid "Nothing on the dashboard yet"
+msgstr ""
+
+msgid "Nothing on this slide yet"
+msgstr ""
+
+msgid "Nothing selected"
+msgstr ""
+
 msgid "Nothing triggered"
+msgstr ""
+
+msgid "Nothing was changed, and nothing can be saved from here until the dashboard has loaded."
 msgstr ""
 
 msgid "Notification Method"
@@ -10433,6 +10680,9 @@ msgstr ""
 msgid "Offline"
 msgstr ""
 
+msgid "Older changes may be unavailable."
+msgstr ""
+
 msgid "Older history exists but is beyond what can be shown here."
 msgstr ""
 
@@ -10512,6 +10762,10 @@ msgstr ""
 msgid "Only e-mail addresses of existing active users can be used as recipients."
 msgstr ""
 
+#, python-format
+msgid "Only editable as JSON, having no value to take a type from: %s"
+msgstr ""
+
 msgid "Only exact match is available for non-string columns."
 msgstr ""
 
@@ -10564,6 +10818,9 @@ msgstr ""
 msgid "Opacity, expects values between 0 and 100"
 msgstr ""
 
+msgid "Open Dashboard V2"
+msgstr ""
+
 msgid "Open Datasource tab"
 msgstr ""
 
@@ -10591,10 +10848,10 @@ msgstr ""
 msgid "Open in SQL Lab"
 msgstr ""
 
-msgid "Open in Superset"
+msgid "Open in SQL lab"
 msgstr ""
 
-msgid "Open in SQL lab"
+msgid "Open in Superset"
 msgstr ""
 
 msgid "Open page"
@@ -10710,6 +10967,9 @@ msgstr ""
 msgid "Outer edge of Pie chart"
 msgstr ""
 
+msgid "Outline"
+msgstr ""
+
 msgid "Outside End"
 msgstr ""
 
@@ -10757,6 +11017,9 @@ msgid "Overwrite existing"
 msgstr ""
 
 msgid "Overwrite text in the editor with a query on this table"
+msgstr ""
+
+msgid "Overwrite with my version"
 msgstr ""
 
 msgid "Owned Created or Favored"
@@ -11013,6 +11276,9 @@ msgid "Pick a nickname for how the database will display in Superset."
 msgstr ""
 
 msgid "Pick a title for you annotation."
+msgstr ""
+
+msgid "Pick a widget on the canvas, or a row in the Outline, to edit it here."
 msgstr ""
 
 msgid "Pick one or more columns that should be shown in the annotation. If you don't select a column all of them will be shown."
@@ -11392,6 +11658,12 @@ msgstr ""
 msgid "Project Id"
 msgstr ""
 
+msgid "Properties"
+msgstr ""
+
+msgid "Properties must be a JSON object."
+msgstr ""
+
 msgid "Properties updated"
 msgstr ""
 
@@ -11402,6 +11674,9 @@ msgid "Public and privately shared sheets"
 msgstr ""
 
 msgid "Publicly shared sheets only"
+msgstr ""
+
+msgid "Publish"
 msgstr ""
 
 msgid "Published"
@@ -11610,6 +11885,9 @@ msgstr ""
 msgid "Recurring (every)"
 msgstr ""
 
+msgid "Redo"
+msgstr ""
+
 msgid "Redo the action"
 msgstr ""
 
@@ -11720,7 +11998,14 @@ msgstr ""
 msgid "Reload the page and try again to continue."
 msgstr ""
 
+msgid "Reloading replaces what is on screen with the saved version. Overwriting replaces the saved version with what is on screen. Keep editing to decide later; saving will ask again."
+msgstr ""
+
 msgid "Remove"
+msgstr ""
+
+#, python-format
+msgid "Remove %s"
 msgstr ""
 
 msgid "Remove System Dark Theme"
@@ -11759,6 +12044,10 @@ msgstr ""
 msgid "Remove mapping"
 msgstr ""
 
+#, python-format
+msgid "Remove metric %s"
+msgstr ""
+
 msgid "Remove notification method"
 msgstr ""
 
@@ -11769,6 +12058,12 @@ msgid "Remove query from log"
 msgstr ""
 
 msgid "Remove sheet"
+msgstr ""
+
+msgid "Remove tab"
+msgstr ""
+
+msgid "Remove widget"
 msgstr ""
 
 #, python-format
@@ -11816,6 +12111,9 @@ msgid "Render HTML"
 msgstr ""
 
 msgid "Render columns in HTML format"
+msgstr ""
+
+msgid "Render this widget in any React app with @apache-superset/widgets, inside a SupersetProvider."
 msgstr ""
 
 msgid "Renders table cells as HTML when applicable. For example, HTML <a> tags will be rendered as hyperlinks."
@@ -12034,6 +12332,10 @@ msgstr ""
 msgid "Reset"
 msgstr ""
 
+#, python-format
+msgid "Reset %s to default"
+msgstr ""
+
 msgid "Reset Columns"
 msgstr ""
 
@@ -12066,6 +12368,12 @@ msgid "Reset your %(app_name)s password"
 msgstr ""
 
 msgid "Resize"
+msgstr ""
+
+msgid "Resize the editor panel"
+msgstr ""
+
+msgid "Resize widget"
 msgstr ""
 
 msgid "Resource already has an attached report."
@@ -12157,6 +12465,9 @@ msgid "Reverse Lat & Long"
 msgstr ""
 
 msgid "Reverse lat/long "
+msgstr ""
+
+msgid "Revert"
 msgstr ""
 
 msgid "Revoke"
@@ -12293,6 +12604,10 @@ msgstr ""
 msgid "Rows"
 msgstr ""
 
+#, python-format
+msgid "Rows %s–%s of %s"
+msgstr ""
+
 msgid "Rows (vertical layout)"
 msgstr ""
 
@@ -12370,6 +12685,9 @@ msgid "S3 query results location"
 msgstr ""
 
 msgid "SAT"
+msgstr ""
+
+msgid "SDK export from classic charts supports Big Number Total with one saved metric and no active filters. To embed a different visualization, create a widget in Dashboard V2 and choose Embed widget."
 msgstr ""
 
 msgid "SEP"
@@ -12475,6 +12793,12 @@ msgstr ""
 msgid "Sample input"
 msgstr ""
 
+msgid "Sample size"
+msgstr ""
+
+msgid "Sample size unavailable"
+msgstr ""
+
 msgid "Samples"
 msgstr ""
 
@@ -12533,6 +12857,12 @@ msgstr ""
 msgid "Save changes"
 msgstr ""
 
+msgid "Save changes before publishing"
+msgstr ""
+
+msgid "Save changes to this dashboard?"
+msgstr ""
+
 msgid "Save changes to your chart?"
 msgstr ""
 
@@ -12549,6 +12879,9 @@ msgid "Save dashboard"
 msgstr ""
 
 msgid "Save dataset"
+msgstr ""
+
+msgid "Save for embedding"
 msgstr ""
 
 msgid "Save for this session"
@@ -12572,10 +12905,16 @@ msgstr ""
 msgid "Save the dataset to preview this mapping. The preview runs against the saved columns, and this mapping uses one that has not been saved yet."
 msgstr ""
 
+msgid "Save the widget to get an id. The server then runs the saved definition and the host cannot change it."
+msgstr ""
+
 msgid "Save this API key securely"
 msgstr ""
 
 msgid "Save this query as a virtual dataset to continue exploring"
+msgstr ""
+
+msgid "Save widget"
 msgstr ""
 
 msgid "Saved"
@@ -12748,6 +13087,18 @@ msgid "Search columns by name"
 msgstr ""
 
 msgid "Search columns..."
+msgstr ""
+
+msgid "Search components"
+msgstr ""
+
+msgid "Search components…"
+msgstr ""
+
+msgid "Search datasets"
+msgstr ""
+
+msgid "Search datasets…"
 msgstr ""
 
 msgid "Search editors"
@@ -12944,6 +13295,9 @@ msgid "Select all data"
 msgstr ""
 
 msgid "Select all items"
+msgstr ""
+
+msgid "Select an approved Teams channel"
 msgstr ""
 
 msgid "Select catalog or type to search catalogs"
@@ -13659,6 +14013,9 @@ msgstr ""
 msgid "Show summary"
 msgstr ""
 
+msgid "Show the editor panel"
+msgstr ""
+
 msgid "Show the main ticks on axes."
 msgstr ""
 
@@ -13772,6 +14129,10 @@ msgstr ""
 msgid "Slice Id"
 msgstr ""
 
+#, python-format
+msgid "Slide %s"
+msgstr ""
+
 msgid "Slider"
 msgstr ""
 
@@ -13840,6 +14201,9 @@ msgstr ""
 msgid "Someone else, or another one of your browser tabs, saved this dataset after you opened it. Saving now would undo those changes, so it was cancelled. Copy your edits, close this dialog, and reopen the dataset to reapply them."
 msgstr ""
 
+msgid "Someone saved this dashboard after you opened it. Your changes have not been saved."
+msgstr ""
+
 msgid "Something went wrong loading the dashboard. Check the dev console for details."
 msgstr ""
 
@@ -13882,6 +14246,9 @@ msgstr ""
 
 #, python-format
 msgid "Sorry, there was an error saving this %s: %s"
+msgstr ""
+
+msgid "Sorry, there was an error saving this dashboard"
 msgstr ""
 
 #, python-format
@@ -14073,6 +14440,9 @@ msgstr ""
 msgid "Start at (UTC)"
 msgstr ""
 
+msgid "Start building"
+msgstr ""
+
 msgid "Start date"
 msgstr ""
 
@@ -14187,6 +14557,9 @@ msgid "Stroked"
 msgstr ""
 
 msgid "Structural"
+msgstr ""
+
+msgid "Structure"
 msgstr ""
 
 msgid "Structure is managed by the upstream semantic layer and is read-only."
@@ -14398,6 +14771,10 @@ msgstr ""
 msgid "TUE"
 msgstr ""
 
+#, python-format
+msgid "Tab %s"
+msgstr ""
+
 msgid "Tab name"
 msgstr ""
 
@@ -14548,6 +14925,30 @@ msgstr ""
 msgid "Tasks will appear here as background operations are executed."
 msgstr ""
 
+msgid "Teams delivery is unavailable. Contact your administrator to check the integration configuration and optional Teams dependency."
+msgstr ""
+
+msgid "Teams delivery requires an alert with attachments disabled."
+msgstr ""
+
+msgid "Teams deployment is not configured"
+msgstr ""
+
+msgid "Teams destination"
+msgstr ""
+
+msgid "Teams destination is not approved"
+msgstr ""
+
+msgid "Teams destination keys must be unique within a schedule"
+msgstr ""
+
+msgid "Teams recipients require an alert schedule"
+msgstr ""
+
+msgid "Teams recipients require disabled attachments (NONE format)"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -14569,6 +14970,9 @@ msgid "Template processing failed: %(ex)s"
 msgstr ""
 
 msgid "Templated link, it's possible to include {{ metric }} or other values coming from the controls."
+msgstr ""
+
+msgid "Templates"
 msgstr ""
 
 msgid "Temporal X-Axis"
@@ -14802,6 +15206,12 @@ msgid "The dashboard has been saved"
 msgstr ""
 
 msgid "The dashboard this report targets was deleted. Restore the dashboard, or update the report to point at an active dashboard."
+msgstr ""
+
+msgid "The dashboard was changed by someone else. Reload it before saving again."
+msgstr ""
+
+msgid "The dashboard was changed while it was being restored. Try the restore again."
 msgstr ""
 
 msgid "The dashboard you are looking for may have been deleted or moved."
@@ -15270,6 +15680,9 @@ msgstr ""
 msgid "The results stored in the backend were stored in a different format, and no longer can be deserialized."
 msgstr ""
 
+msgid "The revision this change is based on is required: send it in an If-Match header or as base_revision."
+msgstr ""
+
 msgid "The rich tooltip shows a list of all series for that point in time"
 msgstr ""
 
@@ -15612,6 +16025,9 @@ msgstr ""
 msgid "There are no filters in this dashboard."
 msgstr ""
 
+msgid "There are no widgets on this dashboard to embed yet."
+msgstr ""
+
 msgid "There are unsaved changes."
 msgstr ""
 
@@ -15866,6 +16282,9 @@ msgstr ""
 msgid "These are the datasets this filter will be applied to."
 msgstr ""
 
+msgid "These belong to the dashboard rather than to its contents. Nothing here is saved yet — the builder holds them in memory."
+msgstr ""
+
 #, python-format
 msgid "This %(schedule)s executes as another user. Only admins can change its content; set the Run As field to your own account to make this change."
 msgstr ""
@@ -15899,6 +16318,9 @@ msgid "This Google Sheets connection impersonates the logged-in user, who has no
 msgstr ""
 
 msgid "This JSON object is generated dynamically when clicking the save or overwrite button in the dashboard view. It is exposed here for reference and for power users who may want to alter specific parameters."
+msgstr ""
+
+msgid "This React metric tile queries the same saved metric using the Superset session of the viewer. The SDK controls its number formatting and appearance."
 msgstr ""
 
 #, python-format
@@ -16032,7 +16454,20 @@ msgid ""
 "                  view should be passed down to the chart containing the annotation data."
 msgstr ""
 
+msgid "This dashboard could not be loaded."
+msgstr ""
+
+#, python-format
+msgid "This dashboard could not be saved: %s"
+msgstr ""
+
 msgid "This dashboard does not exist"
+msgstr ""
+
+msgid "This dashboard does not exist."
+msgstr ""
+
+msgid "This dashboard had structural problems that were repaired on load. Saving will keep the repaired version."
 msgstr ""
 
 msgid "This dashboard has too much data to download directly. Ask an administrator to enable background exports, or lower the row limits of its charts."
@@ -16069,7 +16504,17 @@ msgstr ""
 msgid "This dashboard is ready to embed. In your application, pass the following id to the SDK:"
 msgstr ""
 
+msgid "This dashboard is too large or too deeply nested to be opened here."
+msgstr ""
+
 msgid "This dashboard only"
+msgstr ""
+
+#, python-format
+msgid "This dashboard version can't be restored because its Dashboard v2 document can no longer be saved: %(reason)s%(detail)s"
+msgstr ""
+
+msgid "This dashboard was changed elsewhere"
 msgstr ""
 
 msgid "This dashboard was saved successfully."
@@ -16132,6 +16577,9 @@ msgid "This file is not a supported dashboard export. Re-export the dashboard fr
 msgstr ""
 
 msgid "This filter already exist on the report"
+msgstr ""
+
+msgid "This filter has no target column configured"
 msgstr ""
 
 msgid "This filter is also applied to a partition column for faster queries. See \"View query\" for the generated SQL."
@@ -16244,6 +16692,9 @@ msgstr ""
 msgid "This report runs as %(username)s, who cannot access this %(kind)s. Choose a %(kind)s that user can access, or ask an administrator to update the execution account's access."
 msgstr ""
 
+msgid "This saved Teams destination is unavailable. Ask your administrator to restore it or choose another destination."
+msgstr ""
+
 msgid "This saved filter state predates the member-ID format. Reset it and explicitly choose its values again."
 msgstr ""
 
@@ -16331,6 +16782,18 @@ msgid "This was triggered by:"
 msgid_plural "This may be triggered by:"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "This widget comes from an extension. The host page loads that extension from Superset as it renders; with guest tokens the deployment also needs EMBEDDED_EXTENSION_ASSETS_PUBLIC."
+msgstr ""
+
+msgid "This widget could not be saved for embedding"
+msgstr ""
+
+msgid "This widget has no properties yet. Add them on the JSON tab, and they become fields here."
+msgstr ""
+
+msgid "This widget uses an approved semantic view."
+msgstr ""
 
 #, python-format
 msgid "This will abort (stop) the task for all %s subscriber(s)."
@@ -16918,6 +17381,9 @@ msgstr ""
 msgid "Unable to interpret the time offset: %(offset)s. Use a relative time such as \"1 month ago\"."
 msgstr ""
 
+msgid "Unable to load Teams destinations. Try reopening this dialog."
+msgstr ""
+
 msgid "Unable to load columns for the selected table."
 msgstr ""
 
@@ -17058,6 +17524,9 @@ msgstr ""
 msgid "Unpin from top"
 msgstr ""
 
+msgid "Unpublish"
+msgstr ""
+
 msgid "Unrecognized or duplicate country value; choose the matching country format or normalize source values before aggregation."
 msgstr ""
 
@@ -17074,6 +17543,9 @@ msgstr ""
 
 #, python-format
 msgid "Unsafe template value for key %(key)s: %(value_type)s"
+msgstr ""
+
+msgid "Unsaved changes"
 msgstr ""
 
 msgid "Unsaved dashboard edits"
@@ -17107,6 +17579,9 @@ msgstr ""
 
 #, python-format
 msgid "Unsupported time grain: %(time_grain)s"
+msgstr ""
+
+msgid "Unsupported widget type:"
 msgstr ""
 
 msgid "Untitled"
@@ -17144,6 +17619,9 @@ msgid "Update auto-refresh"
 msgstr ""
 
 msgid "Update chart"
+msgstr ""
+
+msgid "Update saved widget"
 msgstr ""
 
 msgid "Updating chart was stopped"
@@ -17528,6 +18006,12 @@ msgid "Viewers cannot be added while the ENABLE_VIEWERS feature flag is disabled
 msgstr ""
 
 msgid "Viewers is a list of subjects who can view the dashboard. If no viewers are defined, the dashboard is accessible to all users with appropriate datasource permissions."
+msgstr ""
+
+msgid "Viewers sign in to Superset to see these widgets."
+msgstr ""
+
+msgid "Viewers sign in to Superset to see this semantic widget."
 msgstr ""
 
 msgid "Viewport"
@@ -17966,6 +18450,21 @@ msgstr ""
 msgid "Why do I need to create a database?"
 msgstr ""
 
+msgid "Widget could not be created."
+msgstr ""
+
+msgid "Widget could not be deleted."
+msgstr ""
+
+msgid "Widget could not be updated."
+msgstr ""
+
+msgid "Widget saved for embedding"
+msgstr ""
+
+msgid "Widgets you place show up here, in the order they sit on the canvas."
+msgstr ""
+
 msgid "Width"
 msgstr ""
 
@@ -18174,6 +18673,9 @@ msgstr ""
 msgid "You are importing one or more themes that already exist. Overwriting might cause you to lose some of your work. Are you sure you want to overwrite?"
 msgstr ""
 
+msgid "You are not allowed to use SQL expressions in a widget."
+msgstr ""
+
 msgid "You are not an editor of this theme - Read Only"
 msgstr ""
 
@@ -18236,6 +18738,9 @@ msgstr ""
 msgid "You do not have access to the following tables: %s."
 msgstr ""
 
+msgid "You do not have access to this dashboard."
+msgstr ""
+
 msgid "You do not have permission to access this datasource"
 msgstr ""
 
@@ -18285,6 +18790,9 @@ msgstr ""
 msgid "You don't have access to one or more of the referenced datasources."
 msgstr ""
 
+msgid "You don't have access to the data this guest token would grant."
+msgstr ""
+
 msgid "You don't have access to this chart's data"
 msgstr ""
 
@@ -18307,6 +18815,9 @@ msgid "You don't have access to this semantic layer."
 msgstr ""
 
 msgid "You don't have access to this semantic view."
+msgstr ""
+
+msgid "You don't have access to this widget."
 msgstr ""
 
 msgid "You don't have permission to access this resource."
@@ -19584,413 +20095,4 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "№"
-msgstr ""
-
-#, python-format
-msgid "%s (Bot installation required)"
-msgstr ""
-
-#, python-format
-msgid "%s (Unavailable)"
-msgstr ""
-
-msgid ""
-"Install the notification bot in the approved team before delivery. You "
-"can save this alert, but delivery requires an active installation."
-msgstr ""
-
-msgid "No approved Teams destinations are configured. Contact your administrator."
-msgstr ""
-
-msgid "Select an approved Teams channel"
-msgstr ""
-
-msgid ""
-"Teams delivery is unavailable. Contact your administrator to check the "
-"integration configuration and optional Teams dependency."
-msgstr ""
-
-msgid "Teams delivery requires an alert with attachments disabled."
-msgstr ""
-
-msgid "Teams destination"
-msgstr ""
-
-msgid ""
-"This saved Teams destination is unavailable. Ask your administrator to "
-"restore it or choose another destination."
-msgstr ""
-
-msgid "Unable to load Teams destinations. Try reopening this dialog."
-msgstr ""
-
-msgid "A configured Teams destination key is required"
-msgstr ""
-
-msgid "Invalid Teams deployment configuration"
-msgstr ""
-
-msgid "Invalid Teams recipient configuration"
-msgstr ""
-
-msgid "Teams deployment is not configured"
-msgstr ""
-
-msgid "Teams destination is not approved"
-msgstr ""
-
-msgid "Teams destination keys must be unique within a schedule"
-msgstr ""
-
-msgid "Teams recipients require an alert schedule"
-msgstr ""
-
-msgid "Teams recipients require disabled attachments (NONE format)"
-msgstr ""
-
-#, python-format
-msgid "%s-%s of %s"
-msgstr ""
-
-#, python-format
-msgid "%s color"
-msgstr ""
-
-#, python-format
-msgid "%s series · %s customized"
-msgstr ""
-
-msgid "A dashboard is embedded widget by widget: your application renders each saved widget with @apache-superset/widgets, inside a SupersetProvider."
-msgstr ""
-
-msgid "A saved widget is a copy taken when it was saved. After editing a widget here, update its saved copy from the widget menu, and save the dashboard so it remembers the ids."
-msgstr ""
-
-msgid "Access & ownership"
-msgstr ""
-
-#, python-format
-msgid "Add %s"
-msgstr ""
-
-#, python-format
-msgid "Add %s override"
-msgstr ""
-
-msgid "Add a series override…"
-msgstr ""
-
-msgid "Add field"
-msgstr ""
-
-msgid "Add slide"
-msgstr ""
-
-msgid "Add tab"
-msgstr ""
-
-msgid "Building Blocks"
-msgstr ""
-
-msgid "By saved id"
-msgstr ""
-
-msgid "Carousel slides"
-msgstr ""
-
-msgid "Changes were made here before this dashboard had finished loading, so the saved version was not loaded over them."
-msgstr ""
-
-#, python-format
-msgid "Click to clear this widget's own selection: %s."
-msgstr ""
-
-msgid "Collapse widget"
-msgstr ""
-
-msgid "Content"
-msgstr ""
-
-msgid "Copy properties as JSON"
-msgstr ""
-
-msgid "Custom metric…"
-msgstr ""
-
-msgid "Dashboard outline"
-msgstr ""
-
-msgid "Dashboard saved"
-msgstr ""
-
-msgid "Dashboard v2"
-msgstr ""
-
-msgid "Discard my changes and reload"
-msgstr ""
-
-msgid "Drag a Filter widget in from the panel."
-msgstr ""
-
-msgid "Drag a widget from the panel, or click one to place it."
-msgstr ""
-
-msgid "Drag a widget here from the panel."
-msgstr ""
-
-msgid "Drag a widget here to start the first slide."
-msgstr ""
-
-msgid "Editor panel"
-msgstr ""
-
-msgid "Editor panel views"
-msgstr ""
-
-msgid "Embed this dashboard"
-msgstr ""
-
-msgid "Embed widget"
-msgstr ""
-
-msgid "Expand widget"
-msgstr ""
-
-#, python-format
-msgid "Filtered by another widget: %s"
-msgstr ""
-
-#, python-format
-msgid "Filtered by another widget: %s. Click to clear this widget's own selection: %s."
-msgstr ""
-
-msgid "Form"
-msgstr ""
-
-msgid "Group a dimension first"
-msgstr ""
-
-msgid "Hide the editor panel"
-msgstr ""
-
-msgid "History"
-msgstr ""
-
-msgid "Inline"
-msgstr ""
-
-#, python-format
-msgid "Move %s down"
-msgstr ""
-
-#, python-format
-msgid "Move %s up"
-msgstr ""
-
-#, python-format
-msgid "Move metric %s down"
-msgstr ""
-
-#, python-format
-msgid "Move metric %s up"
-msgstr ""
-
-msgid "No filters yet"
-msgstr ""
-
-msgid "No matching datasets"
-msgstr ""
-
-msgid "No matching widgets"
-msgstr ""
-
-msgid "No series available to customize yet."
-msgstr ""
-
-msgid "Not available yet"
-msgstr ""
-
-msgid "Not saved yet"
-msgstr ""
-
-msgid "Not saved:"
-msgstr ""
-
-#, python-format
-msgid "Nothing here is called “%s”."
-msgstr ""
-
-msgid "Nothing in this carousel yet"
-msgstr ""
-
-msgid "Nothing in this tab yet"
-msgstr ""
-
-msgid "Nothing on the dashboard yet"
-msgstr ""
-
-msgid "Nothing on this slide yet"
-msgstr ""
-
-msgid "Nothing selected"
-msgstr ""
-
-msgid "Nothing was changed, and nothing can be saved from here until the dashboard has loaded."
-msgstr ""
-
-#, python-format
-msgid "Only editable as JSON, having no value to take a type from: %s"
-msgstr ""
-
-msgid "Outline"
-msgstr ""
-
-msgid "Overwrite with my version"
-msgstr ""
-
-msgid "Pick a widget on the canvas, or a row in the Outline, to edit it here."
-msgstr ""
-
-msgid "Properties"
-msgstr ""
-
-msgid "Properties must be a JSON object."
-msgstr ""
-
-msgid "Redo"
-msgstr ""
-
-msgid "Reloading replaces what is on screen with the saved version. Overwriting replaces the saved version with what is on screen. Keep editing to decide later; saving will ask again."
-msgstr ""
-
-#, python-format
-msgid "Remove %s"
-msgstr ""
-
-#, python-format
-msgid "Remove metric %s"
-msgstr ""
-
-msgid "Remove tab"
-msgstr ""
-
-msgid "Remove widget"
-msgstr ""
-
-msgid "Render this widget in any React app with @apache-superset/widgets, inside a SupersetProvider."
-msgstr ""
-
-#, python-format
-msgid "Reset %s to default"
-msgstr ""
-
-msgid "Resize the editor panel"
-msgstr ""
-
-msgid "Resize widget"
-msgstr ""
-
-msgid "Revert"
-msgstr ""
-
-msgid "Save changes to this dashboard?"
-msgstr ""
-
-msgid "Save for embedding"
-msgstr ""
-
-msgid "Save the widget to get an id. The server then runs the saved definition and the host cannot change it."
-msgstr ""
-
-msgid "Save widget"
-msgstr ""
-
-msgid "Search components"
-msgstr ""
-
-msgid "Search components…"
-msgstr ""
-
-msgid "Search datasets"
-msgstr ""
-
-msgid "Search datasets…"
-msgstr ""
-
-msgid "Show the editor panel"
-msgstr ""
-
-#, python-format
-msgid "Slide %s"
-msgstr ""
-
-msgid "Someone saved this dashboard after you opened it. Your changes have not been saved."
-msgstr ""
-
-msgid "Sorry, there was an error saving this dashboard"
-msgstr ""
-
-msgid "Start building"
-msgstr ""
-
-msgid "Structure"
-msgstr ""
-
-#, python-format
-msgid "Tab %s"
-msgstr ""
-
-msgid "Templates"
-msgstr ""
-
-msgid "There are no widgets on this dashboard to embed yet."
-msgstr ""
-
-msgid "These belong to the dashboard rather than to its contents. Nothing here is saved yet — the builder holds them in memory."
-msgstr ""
-
-msgid "This dashboard could not be loaded."
-msgstr ""
-
-#, python-format
-msgid "This dashboard could not be saved: %s"
-msgstr ""
-
-msgid "This dashboard does not exist."
-msgstr ""
-
-msgid "This dashboard had structural problems that were repaired on load. Saving will keep the repaired version."
-msgstr ""
-
-msgid "This dashboard is too large or too deeply nested to be opened here."
-msgstr ""
-
-msgid "This dashboard was changed elsewhere"
-msgstr ""
-
-msgid "This widget comes from an extension. The host page loads that extension from Superset as it renders; with guest tokens the deployment also needs EMBEDDED_EXTENSION_ASSETS_PUBLIC."
-msgstr ""
-
-msgid "This widget could not be saved for embedding"
-msgstr ""
-
-msgid "This widget has no properties yet. Add them on the JSON tab, and they become fields here."
-msgstr ""
-
-msgid "Unsaved changes"
-msgstr ""
-
-msgid "Unsupported widget type:"
-msgstr ""
-
-msgid "Update saved widget"
-msgstr ""
-
-msgid "Widget saved for embedding"
-msgstr ""
-
-msgid "Widgets you place show up here, in the order they sit on the canvas."
-msgstr ""
-
-msgid "You do not have access to this dashboard."
 msgstr ""

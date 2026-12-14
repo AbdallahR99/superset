@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Superset VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-02 06:18+0000\n"
+"POT-Creation-Date: 2026-12-14 06:08+0000\n"
 "PO-Revision-Date: 2026-01-25 16:09+1300\n"
 "Last-Translator: karo.co.nz\n"
 "Language: mi\n"
@@ -234,12 +234,6 @@ msgstr "% o te tapeke rārangi"
 msgid "% of total"
 msgstr "% o te katoa"
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
-# ja, pt, pt_BR, sl, zh]
-#, fuzzy, python-format
-msgid "%(alertType)s \"%(alertName)s\" triggered successfully"
-msgstr "I whakahohe angitu te %(alertType)s \"%(alertName)s\""
-
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
 msgid ""
@@ -274,6 +268,16 @@ msgid "%(dialect)s cannot be used as a data source for security reasons."
 msgstr ""
 "Kāore e taea te whakamahi i te %(dialect)s hei puna raraunga mō ngā take "
 "haumaru."
+
+#, python-format
+msgid ""
+"%(engine)s doesn't support partition filter mapping, so charts won't "
+"mirror filters onto the partition column."
+msgstr ""
+
+#, python-format
+msgid "%(file)s (database \"%(name)s\")"
+msgstr ""
 
 #. i18n: %(firstSuggestions)s is a comma-separated list of every suggested
 #. parameter name except the last one, which is %(lastSuggestion)s.
@@ -377,6 +381,12 @@ msgstr ""
 
 #, python-format
 msgid ""
+"%(reason)s Ask the asset owner or an administrator for the required "
+"access, then retry."
+msgstr ""
+
+#, python-format
+msgid ""
 "%(report_type)s schedule frequency exceeding limit. Please configure a "
 "schedule with a minimum interval of %(minimum_interval)d minutes per "
 "execution."
@@ -409,6 +419,18 @@ msgstr ""
 #, fuzzy, python-format
 msgid "%s %s"
 msgstr "%s%s"
+
+#, python-format
+msgid "%s (Bot installation required)"
+msgstr ""
+
+#, python-format
+msgid "%s (Draft)"
+msgstr ""
+
+#, python-format
+msgid "%s (Unavailable)"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -531,6 +553,10 @@ msgid "%s chart updated"
 msgid_plural "%s charts updated"
 msgstr[0] "I whakahouhia te %s tūtohi"
 msgstr[1] "I whakahouhia ngā tūtohi e %s"
+
+#, python-format
+msgid "%s color"
+msgstr ""
 
 #, fuzzy, python-format
 msgid "%s column"
@@ -737,6 +763,10 @@ msgstr "I rahua te tāpiri i ngā tirohanga tikanga %s"
 msgid "%s semantic view(s) failed to add: %s"
 msgstr "I rahua te tāpiri i ngā tirohanga tikanga %s: %s"
 
+#, python-format
+msgid "%s series · %s customized"
+msgstr ""
+
 #, fuzzy, python-format
 msgid "%s tab selected"
 msgstr "%s Kua Tīpakohia"
@@ -753,6 +783,10 @@ msgstr "%s — pāwhiri i te tūtohi hei hoki"
 #, python-format
 msgid "%s%s"
 msgstr "%s%s"
+
+#, python-format
+msgid "%s-%s of %s"
+msgstr ""
 
 msgid "(Removed)"
 msgstr "(Kua Tangohia)"
@@ -881,6 +915,9 @@ msgstr ""
 "-- Tuhipoka: Mēnā karekau koe e tiaki i tō pātai, KAREKAU ēnei ripa e mau"
 " tonu mēnā ka whakakore koe i ō pihikete, ka huri rawa rānei i ngā "
 "pūtirotiro.\n"
+
+msgid "-----BEGIN PRIVATE KEY-----"
+msgstr ""
 
 #, fuzzy, python-format
 msgid "... and %d more"
@@ -1270,6 +1307,9 @@ msgstr "Kōwhiri tīwae hei poroporo hei rā"
 msgid "A comma-separated list of schemas that files are allowed to upload to."
 msgstr "He rārangi māmā-wehea o ngā hanga e whakāetia ana ngā kōnae ki te tukuake."
 
+msgid "A configured Teams destination key is required"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -1285,6 +1325,17 @@ msgstr ""
 " o taua mana. Mō ētahi atu tātai, mana rānei, tautuhia anō ka kowhiri anō"
 " i ngā āpure, i ngā uara rongoā rānei. Mēnā e aro ana ki tētahi atu "
 "tirohanga pūtaketake, tangohia tēnei hoahoa i tōna whānuitanga."
+
+msgid ""
+"A dashboard is embedded widget by widget: your application renders each "
+"saved widget with @apache-superset/widgets, inside a SupersetProvider."
+msgstr ""
+
+msgid ""
+"A database operation failed. Test the destination database connection and"
+" check its credentials and permissions. If it still fails, contact an "
+"administrator with the reference below."
+msgstr ""
 
 msgid "A database port is required when connecting via SSH Tunnel."
 msgstr "E hiahiatia ana he tauranga pātengi raraunga ina hono mā te SSH Tunnel."
@@ -1520,6 +1571,12 @@ msgstr "He URL ka taea te pānui mō tō papatohu"
 msgid "A reference to the [Time] configuration, taking granularity into account"
 msgstr "He tohutoro ki te whirihora [Wā], me te aro ki te māeneene"
 
+msgid ""
+"A referenced database, schema, or table is unavailable. Check that it "
+"exists in the destination connection and that the database account can "
+"access it, then retry."
+msgstr ""
+
 #, python-format
 msgid "A report named \"%(name)s\" already exists"
 msgstr "Kei te tīari kē tētahi pūrongo ko \"%(name)s\" te ingoa"
@@ -1533,6 +1590,15 @@ msgstr ""
 #, fuzzy
 msgid "A rule with this name already exists."
 msgstr "Kua whai wāhi kē tētahi ture me tēnei ingoa."
+
+msgid "A saved query with this name already exists"
+msgstr ""
+
+msgid ""
+"A saved widget is a copy taken when it was saved. After editing a widget "
+"here, update its saved copy from the widget menu, and save the dashboard "
+"so it remembers the ids."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -1701,6 +1767,21 @@ msgstr "AQE"
 msgid "AUG"
 msgstr "HER"
 
+msgid "AWS Access Key ID"
+msgstr ""
+
+msgid "AWS Secret Access Key"
+msgstr ""
+
+msgid "AWS access key ID"
+msgstr ""
+
+msgid "AWS region, e.g. us-east-1"
+msgstr ""
+
+msgid "AWS secret access key"
+msgstr ""
+
 #, fuzzy
 msgid "Aborted"
 msgstr "Kua Tīmata"
@@ -1719,6 +1800,9 @@ msgstr "Whakaae"
 
 msgid "Access"
 msgstr "Urunga"
+
+msgid "Access & ownership"
+msgstr ""
 
 msgid "Access token"
 msgstr "Tohu urunga"
@@ -1743,6 +1827,12 @@ msgstr "Mahinga"
 msgid "Active"
 msgstr "Hohe"
 
+msgid ""
+"Active alerts and reports may stop delivering if their execution account "
+"is not an Admin or dashboard editor. Check the accounts running those "
+"schedules before unpublishing."
+msgstr ""
+
 msgid "Actual Values"
 msgstr "Uara Tūturu"
 
@@ -1763,6 +1853,14 @@ msgstr "Hōputu urutau"
 
 msgid "Add"
 msgstr "Tāpiri"
+
+#, python-format
+msgid "Add %s"
+msgstr ""
+
+#, python-format
+msgid "Add %s override"
+msgstr ""
 
 #, fuzzy, python-format
 msgid "Add %s view(s)"
@@ -1822,11 +1920,17 @@ msgstr "Tāpiri Mono"
 msgid "Add a dataset"
 msgstr "Tāpiri rārangi raraunga"
 
+msgid "Add a datasource"
+msgstr ""
+
 msgid "Add a new tab"
 msgstr "Tāpiri ripa hou"
 
 msgid "Add a new tab to create SQL Query"
 msgstr "Tāpiri ripa hou hei hanga i te Pātai SQL"
+
+msgid "Add a series override…"
+msgstr ""
 
 msgid "Add additional custom parameters"
 msgstr "Tāpiri tawhā ritenga atu anō"
@@ -1920,6 +2024,9 @@ msgstr "Tāpiri wāhiwahi"
 msgid "Add extra connection information."
 msgstr "Tāpiri mōhiohio hononga taapiri."
 
+msgid "Add field"
+msgstr ""
+
 msgid "Add filter"
 msgstr "Tāpiri tātari"
 
@@ -1950,6 +2057,9 @@ msgstr "Tāpiri tātari"
 
 msgid "Add group"
 msgstr "Tāpiri rōpū"
+
+msgid "Add interval bounds above to configure colors here."
+msgstr ""
 
 msgid "Add item"
 msgstr "Tāpiri mea"
@@ -1985,6 +2095,9 @@ msgstr "Tāpiri, whakatika rānei i ngā tātari"
 msgid "Add or edit filters and controls"
 msgstr "Tāpiri, whakatika rānei i ngā tātari"
 
+msgid "Add ranges above to configure their colors here."
+msgstr ""
+
 #, fuzzy
 msgid "Add report"
 msgstr "Tāpiri Pūrongo"
@@ -2004,8 +2117,14 @@ msgstr "Tāpiri taipitopito tohu ratonga"
 msgid "Add sheet"
 msgstr "Tāpiri hīti"
 
+msgid "Add slide"
+msgstr ""
+
 msgid "Add subgroup"
 msgstr "Tāpiri rōpū-iti"
+
+msgid "Add tab"
+msgstr ""
 
 msgid "Add tag to entities"
 msgstr "Tāpiri tohu ki ngā pūtahi"
@@ -2243,6 +2362,10 @@ msgstr ""
 msgid "Alert"
 msgstr "Matohi"
 
+#, python-format
+msgid "Alert \"%(alertName)s\" triggered successfully"
+msgstr ""
+
 msgid "Alert Triggered, In Grace Period"
 msgstr "Matohi Kua Whakaohongia, I roto i te Wā Aroha"
 
@@ -2254,6 +2377,9 @@ msgstr "Ihirangi matohi"
 
 msgid "Alert ended grace period."
 msgstr "Matohi kua mutu te wā aroha."
+
+msgid "Alert execution failed. Contact the alert owner for details."
+msgstr ""
 
 msgid "Alert failed"
 msgstr "I rahua te matohi"
@@ -2925,6 +3051,11 @@ msgstr "Kei te haere kē he kaweake mō tēnei papatohu."
 msgid "An unexpected error occurred"
 msgstr "I puta he hapa ohorere"
 
+msgid ""
+"An unexpected error occurred. Contact an administrator with this "
+"reference and the time of the import."
+msgstr ""
+
 msgid "Anchor to"
 msgstr "Punga ki"
 
@@ -3240,6 +3371,12 @@ msgstr "I tuhia te %s tūemi; i muku tūturu te %s tirohanga kupu-tikanga"
 msgid "Archived by"
 msgstr "Tuhia e"
 
+msgid ""
+"Archived charts and dashboards may still depend on this dataset, "
+"including assets you cannot view. Archiving or permanently deleting this "
+"dataset can prevent those assets from working after they are recovered."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Archived items must be recovered before they can be opened."
@@ -3396,6 +3533,10 @@ msgstr ""
 msgid "Arrow"
 msgstr "Pere"
 
+#, python-format
+msgid "Ask an administrator to grant you %(permission)s on %(resource)s."
+msgstr ""
+
 msgid "Assign a set of parameters as"
 msgstr "Tūtohua tētahi huinga tawhā hei"
 
@@ -3410,11 +3551,17 @@ msgstr "Ngā whakatūpato me ngā pūrongo e pā ana"
 msgid "Asynchronous query execution"
 msgstr "Whakatutukitanga pātai kore-hangarite"
 
+msgid "Athena work group to run queries against"
+msgstr ""
+
 msgid "Attribution"
 msgstr "Whakatuakī"
 
 msgid "August"
 msgstr "Hereturikōkā"
+
+msgid "Authentication method"
+msgstr ""
 
 #, fuzzy
 msgid "Authorization Request URI"
@@ -3580,6 +3727,9 @@ msgstr "Ahunga pae"
 msgid "Base"
 msgstr "Pūtake"
 
+msgid "Base background"
+msgstr ""
+
 msgid "Base exponent"
 msgstr "Pūmahi pūtake"
 
@@ -3641,6 +3791,9 @@ msgstr "Kia tūpato."
 msgid "Before"
 msgstr "I mua"
 
+msgid "Below minimum sample size"
+msgstr ""
+
 msgid "Big Number"
 msgstr "Tau Nui"
 
@@ -3662,6 +3815,9 @@ msgstr "PŪRUHI"
 #, fuzzy, python-format
 msgid "Block %(block_num)s out of %(block_count)s"
 msgstr "Poraka %(block_num)s o %(block_count)s"
+
+msgid "Border"
+msgstr ""
 
 msgid "Border color"
 msgstr "Tae tapa"
@@ -3767,6 +3923,9 @@ msgstr "Rohe mō te tukutuku-Y tuarua. Ka mahi anake ina whakahohe i ngā rohe"
 msgid "Box Plot"
 msgstr "Kauwhata Pouaka"
 
+msgid "Break"
+msgstr ""
+
 msgid "Breakdowns"
 msgstr "Wāwāhi"
 
@@ -3806,6 +3965,9 @@ msgstr "Kia kaua te ine rahi mirumiru e kōwhiri kino"
 msgid "Bucket break points"
 msgstr "Tohu wehe peeke"
 
+msgid "Building Blocks"
+msgstr ""
+
 msgid "Bulk select"
 msgstr "Tīpako parau"
 
@@ -3840,6 +4002,9 @@ msgstr "Mā te kī: whakamahia ngā ingoa tīwae hei kī kōmaka"
 
 msgid "By key: use row names as sorting key"
 msgstr "Mā te kī: whakamahia ngā ingoa rārangi hei kī kōmaka"
+
+msgid "By saved id"
+msgstr ""
 
 msgid "By value: use metric values as sorting key"
 msgstr "Mā te uara: whakamahia ngā uara ine hei kī kōmaka"
@@ -3997,6 +4162,11 @@ msgstr "Momo tatauranga"
 msgid "Calendar Heatmap"
 msgstr "Mahere Wera Maramataka"
 
+msgid ""
+"Calendar Heatmap is not yet supported on semantic views. Use a Line or "
+"Bar chart."
+msgstr ""
+
 msgid "Can not move top level tab into nested tabs"
 msgstr "Kāore e taea te neke i te ripa taumata runga ki ngā ripa whakawhāiti"
 
@@ -4064,6 +4234,9 @@ msgstr ""
 "/api/v1/dataset/<uuid>/restore) ka mau tonu ngā huinga raraunga, engari e"
 " kore tonu e taea te muku i te pātengi raraunga."
 
+msgid "Cannot delete semantic views"
+msgstr ""
+
 #, fuzzy
 msgid "Cannot delete system themes"
 msgstr "Kāore e taea te uru ki te pātai"
@@ -4113,6 +4286,9 @@ msgstr "Kāore e taea te poroporo i te aho wā [%(human_readable)s]"
 #, fuzzy
 msgid "Captcha"
 msgstr "Hanga kauwhata"
+
+msgid "Carousel slides"
+msgstr ""
 
 msgid "Cartodiagram"
 msgstr "Cartodiagram"
@@ -4309,6 +4485,11 @@ msgstr "Kua tiakina ngā huringa."
 msgid "Changes the sort value of the items in the legend only"
 msgstr "Ka huri i te uara kōmaka o ngā āhuatanga i te rarangi ingoa anake"
 
+msgid ""
+"Changes were made here before this dashboard had finished loading, so the"
+" saved version was not loaded over them."
+msgstr ""
+
 msgid "Changing one or more of these dashboards is forbidden"
 msgstr "He tapu te whakarereke i tētahi, i ētahi rānei o ēnei papatohu"
 
@@ -4442,6 +4623,10 @@ msgstr "Kua tiakina te kauwhata [%s]"
 msgid "Chart [%s] was added to dashboard [%s]"
 msgstr "I tāpiritia te kauwhata [%s] ki te papatohu [%s]"
 
+#, python-format
+msgid "Chart archived: %s"
+msgstr ""
+
 msgid "Chart cache timeout"
 msgstr "Wā kore-mahi keteroki kauwhata"
 
@@ -4539,6 +4724,9 @@ msgstr "Taitara kauwhata"
 msgid "Chart type"
 msgstr "Taitara kauwhata"
 
+msgid "Chart type must be a string."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
 msgid "Chart updated: %s"
@@ -4591,6 +4779,12 @@ msgstr "Tirohia tēnei kauwhata: "
 msgid "Check out this dashboard: "
 msgstr "Tirohia tēnei papatohu: "
 
+msgid ""
+"Check the import file and destination connection settings. If the problem"
+" continues, contact an administrator with the error and time of the "
+"import."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [no refs]
 #, fuzzy
 msgid "Check the value transform →"
@@ -4615,6 +4809,9 @@ msgstr ""
 #, fuzzy
 msgid "Checking for affected charts and dashboards…"
 msgstr "E tirotiro ana i ngā tūtohi me ngā papatohu kua pāngia…"
+
+msgid "Checking which charts will be removed…"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [no refs]
 #, fuzzy
@@ -4903,6 +5100,10 @@ msgstr "Pāwhiria hei tāpiri i tētahi papa hou"
 msgid "Click to cancel sorting"
 msgstr "Pāwhiria hei whakakore i te kōmaka"
 
+#, python-format
+msgid "Click to clear this widget's own selection: %s."
+msgstr ""
+
 msgid "Click to edit"
 msgstr "Pāwhiria hei whakatika"
 
@@ -5033,6 +5234,9 @@ msgstr "Whakaiti tautuhinga"
 msgid "Collapse tab content"
 msgstr "Hīngonga ihirangi ripa"
 
+msgid "Collapse widget"
+msgstr ""
+
 msgid "Color"
 msgstr "Tae"
 
@@ -5120,6 +5324,20 @@ msgstr "Tae mō ngā pae kei te taha matau o te hoahoa"
 msgid "Color for breakpoint"
 msgstr "Tohu wehe peeke"
 
+msgid "Color for decrease"
+msgstr ""
+
+msgid "Color for increase"
+msgstr ""
+
+#, python-format
+msgid "Color for interval up to %s"
+msgstr ""
+
+#, python-format
+msgid "Color for range up to %s"
+msgstr ""
+
 msgid "Color metric"
 msgstr "Ine tae"
 
@@ -5137,6 +5355,16 @@ msgstr "Kaupapa tae"
 #, fuzzy, python-format
 msgid "Color scheme: %s"
 msgstr "Kaupapa tae: %s"
+
+msgid ""
+"Color used for the arrow and symbols when the metric decreased from the "
+"comparison value. Defaults to red."
+msgstr ""
+
+msgid ""
+"Color used for the arrow and symbols when the metric increased from the "
+"comparison value. Defaults to green."
+msgstr ""
 
 msgid ""
 "Color used when the close value is greater than or equal to the open "
@@ -5285,6 +5513,10 @@ msgid "Columns folder can only contain column items"
 msgstr "Ko te kōpaki tīwae ka taea anake te pupuri i ngā mea tīwae"
 
 #, python-format
+msgid "Columns mapped to the same target: %(columns)s"
+msgstr ""
+
+#, python-format
 msgid "Columns missing in dataset: %(invalid_columns)s"
 msgstr "Tīwae e ngaro ana i te rārangi raraunga: %(invalid_columns)s"
 
@@ -5329,15 +5561,6 @@ msgstr "Ngā pou e taea ai e ngā kaiwhakaaro te kōwhiri hei whakarōpū i ngā
 
 msgid "Combine metrics"
 msgstr "Whakakotahi ine"
-
-msgid ""
-"Comma-separated color picks for the intervals, e.g. 1,2,4. Integers "
-"denote colors from the chosen color scheme and are 1-indexed. Length must"
-" be matching that of interval bounds."
-msgstr ""
-"Tīpako tae māmā-wehea mō ngā wā, hei tauira 1,2,4. Ko ngā tau ka tohu i "
-"ngā tae mai i te kaupapa tae kua kōwhiria, ā, ka tīmata i te 1. Me ōrite "
-"te roa ki te roa o ngā rohe wā."
 
 msgid ""
 "Comma-separated interval bounds, e.g. 2,4,5 for intervals 0-2, 2-4 and "
@@ -5522,6 +5745,9 @@ msgstr "Whirihora i tēnei papatohu hei tāmau ki tētahi taupānga tukutuku o w
 msgid "Configure your how you overlay is displayed here."
 msgstr "Whirihora i te whakaaturanga o tō kōpaki ki konei."
 
+msgid "Configured"
+msgstr ""
+
 #, fuzzy
 msgid "Confirm"
 msgstr "Whakaū tiaki"
@@ -5597,6 +5823,9 @@ msgstr "He pai te tūhononga!"
 msgid "Contact the report owner for error details."
 msgstr "Whakapā atu ki te rangatira o te pūrongo mō ngā taipitopito hapa."
 
+msgid "Container background"
+msgstr ""
+
 #, fuzzy
 msgid "Contains"
 msgstr "Auau tonu"
@@ -5616,6 +5845,9 @@ msgstr "Kei roto tētahi"
 #, fuzzy, python-format
 msgid "Contains text (ILIKE %x%)"
 msgstr "Kei roto he kuputuhi (ILIKE %x%)"
+
+msgid "Content"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -5723,6 +5955,9 @@ msgstr "Tārua pātai wāhanga ki te papatopenga"
 msgid "Copy permalink to clipboard"
 msgstr "Tārua hononga-ā-mau ki te papatopenga"
 
+msgid "Copy properties as JSON"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: lv]
 #, fuzzy
 msgid "Copy query"
@@ -5787,6 +6022,11 @@ msgstr ""
 "Kāore i taea te tiki aunoa: %s. He maha ngā wā ka aukatia tēnei e te "
 "tūmau mamao (CORS); me tāruatia ōna ihirangi ā-ringa hei utu."
 
+msgid ""
+"Could not change dashboard publication. Refresh to check its status, then"
+" try again."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
 msgid ""
@@ -5807,14 +6047,19 @@ msgstr ""
 "whakawhirinaki ana ki ngā %s kua tīpakohia. Tērā pea ka pakaru ngā tūtohi"
 " me ngā papatohu mēnā ka mukua."
 
+msgid ""
+"Could not check which charts will be removed. Restoring may remove charts"
+" added after this version."
+msgstr ""
+
 #, python-format
 msgid "Could not connect to database: \"%(database)s\""
 msgstr "Kāore i taea te hono ki te pātengi raraunga: \"%(database)s\""
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
-#, fuzzy, python-format
-msgid "Could not delete semantic views %s: %s"
-msgstr "Kāore i taea te muku i ngā tirohanga tikanga %s: %s"
+msgid ""
+"Could not enrich the controls for this widget; showing the default form. "
+"See the server logs for details."
+msgstr ""
 
 msgid "Could not fetch all saved charts"
 msgstr "Kāore i taea te tiki i ngā kauwhata katoa kua tiakina"
@@ -5823,6 +6068,10 @@ msgstr "Kāore i taea te tiki i ngā kauwhata katoa kua tiakina"
 #, fuzzy, python-format
 msgid "Could not find %s"
 msgstr "Kāore i kitea a %s"
+
+#, python-format
+msgid "Could not import %(asset)s. %(recovery)s Reference: %(reference)s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 #, fuzzy
@@ -5846,6 +6095,10 @@ msgid ""
 msgstr ""
 "Kāore i taea te uta i te raraunga meta mō tēnei whirihora; e whakaaturia "
 "ana te puka taunoa. Tirohia ngā rangitaki tūmau mō ngā taipitopito."
+
+#, python-format
+msgid "Could not load the stored secrets: %s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -5879,6 +6132,9 @@ msgstr ""
 "Kāore i taea te whakatau i te kaiwhakamahi hei whakaahua i runga i te "
 "hononga pātengi raraunga. Kāore i whakahaerea te pātai, nā te mea tērā ka"
 " hono hei kaiwhakamahi he."
+
+msgid "Could not save this schedule"
+msgstr ""
 
 msgid "Could not validate the user in the current session."
 msgstr "Kāore i taea te manatoko i te kaiwhakamahi i te wātaka o nāianei."
@@ -6049,10 +6305,10 @@ msgstr "Ngā"
 msgid "Cross-filter column"
 msgstr "Korahi tātari-whiti"
 
-msgid "Cross-filter will be applied to all of the charts that use this dataset."
+msgid ""
+"Cross-filter will be applied to the charts in this chart's cross-"
+"filtering scope."
 msgstr ""
-"Ka whakahaeretia te tātari-whiti ki ngā kauwhata katoa e whakamahi ana i "
-"tēnei rārangi raraunga."
 
 msgid "Cross-filtering is not enabled for this dashboard."
 msgstr "Kāore i whakahohengia te tātari-whiti mō tēnei papatohu."
@@ -6182,6 +6438,9 @@ msgstr "Rā ritenga"
 #, fuzzy
 msgid "Custom fields not available in aggregated heatmap cells"
 msgstr "Kāore ngā āpure whakaahuatia i wātea i roto i ngā pūtau mahere wera kōpiri"
+
+msgid "Custom metric…"
+msgstr ""
 
 msgid "Custom time filter plugin"
 msgstr "Mono tātari wā ritenga"
@@ -6356,6 +6615,10 @@ msgstr "Papatohu"
 msgid "Dashboard %(dashboard_id)s not found"
 msgstr "Kāore i kitea te papatohu %(dashboard_id)s"
 
+#, python-format
+msgid "Dashboard %(id)s not found"
+msgstr ""
+
 #, fuzzy
 msgid "Dashboard Filter"
 msgstr "Taitara papatohu"
@@ -6443,6 +6706,9 @@ msgstr "E hiahiatia ana te ingoa whakamutunga"
 msgid "Dashboard native filters could not be patched."
 msgstr "Kāore i taea te pani i ngā tātari taketake papatohu."
 
+msgid "Dashboard outline"
+msgstr ""
+
 msgid "Dashboard parameters are invalid."
 msgstr "He muhu ngā tawhā papatohu."
 
@@ -6451,6 +6717,9 @@ msgstr "Āhuatanga papatohu"
 
 msgid "Dashboard properties updated"
 msgstr "Kua whakahouhia ngā āhuatanga papatohu"
+
+msgid "Dashboard published"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -6461,6 +6730,9 @@ msgstr "Kua whakaingoatia anōtia te papatohu"
 #, fuzzy, python-format
 msgid "Dashboard renamed to '%s'"
 msgstr "Kua whakaingoatia anōtia te papatohu ki '%s'"
+
+msgid "Dashboard saved"
+msgstr ""
 
 msgid "Dashboard scheme"
 msgstr "Kaupapa papatohu"
@@ -6475,6 +6747,9 @@ msgstr "Ka pā ngā tātari awhe wā papatohu ki ngā tīwae wā kua tautuhia i"
 msgid "Dashboard title"
 msgstr "Taitara papatohu"
 
+msgid "Dashboard unpublished"
+msgstr ""
+
 #, fuzzy, python-format
 msgid "Dashboard updated %s"
 msgstr "I Whakahouhia Whakamutunga %s"
@@ -6486,6 +6761,12 @@ msgstr "Kua whakahoutia te papatohu: %s"
 
 msgid "Dashboard usage"
 msgstr "Whakamahinga papatohu"
+
+msgid "Dashboard v2"
+msgstr ""
+
+msgid "Dashboard v2 could not be saved."
+msgstr ""
 
 msgid "Dashboards"
 msgstr "Papatohu"
@@ -6904,6 +7185,9 @@ msgstr "Uara Taunoa"
 msgid "Default color"
 msgstr "Kātaloka Taunoa"
 
+msgid "Default column expansion depth"
+msgstr ""
+
 #, fuzzy
 msgid "Default datetime column"
 msgstr "Wā taunoa"
@@ -6928,6 +7212,12 @@ msgid ""
 msgstr ""
 "Whānui tīwae iti taunoa i ngā pika, ka taea e te whānui tūturu te rahi "
 "ake i tēnei mēnā karekau e hiahiatia e ētahi atu tīwae te wāhi nui"
+
+msgid "Default row expansion depth"
+msgstr ""
+
+msgid "Default schema (database) to connect to"
+msgstr ""
 
 msgid "Default value must be set when \"Filter has default value\" is checked"
 msgstr "Me tautuhi te uara taunoa ina pātia \"He uara taunoa tō te Tātari\""
@@ -7187,6 +7477,15 @@ msgstr "Mukua te mea kua tīpakohia"
 msgid "Delete template"
 msgstr "Muku tauira"
 
+#, python-format
+msgid "Delete the other semantic view, %s? This cannot be undone."
+msgid_plural "Delete the other semantic views, %s? This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Delete the other semantic views?"
+msgstr ""
+
 #, fuzzy
 msgid "Delete theme"
 msgstr "Muku tauira"
@@ -7285,6 +7584,12 @@ msgstr "Kua Mukua %s"
 #, fuzzy, python-format
 msgid "Deleted %s item(s)"
 msgstr "Kua mukua te %s tūemi"
+
+#, python-format
+msgid "Deleted %s semantic view"
+msgid_plural "Deleted %s semantic views"
+msgstr[0] ""
+msgstr[1] ""
 
 #, fuzzy, python-format
 msgid "Deleted group: %s"
@@ -7425,6 +7730,9 @@ msgstr "Kupu whakamārama ka puta i raro i tō Tau Nui"
 
 msgid "Deselect all"
 msgstr "Kore-tīpakohia te katoa"
+
+msgid "Deselect the items you cannot modify and try again."
+msgstr ""
 
 #, fuzzy
 msgid "Design with"
@@ -7579,6 +7887,9 @@ msgstr ""
 
 msgid "Discard"
 msgstr "Whakarerea"
+
+msgid "Discard my changes and reload"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [no refs]
 #, fuzzy
@@ -7815,10 +8126,25 @@ msgstr ""
 msgid "Draft"
 msgstr "Tuhinga"
 
+msgid "Draft dashboard access"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
 msgid "Drag %s folder"
 msgstr "Toia te kōpaki %s"
+
+msgid "Drag a Filter widget in from the panel."
+msgstr ""
+
+msgid "Drag a widget from the panel, or click one to place it."
+msgstr ""
+
+msgid "Drag a widget here from the panel."
+msgstr ""
+
+msgid "Drag a widget here to start the first slide."
+msgstr ""
 
 msgid "Drag and drop components and charts to the dashboard"
 msgstr "Tō-me-tuku i ngā waeine me ngā kauwhata ki te papatohu"
@@ -8039,7 +8365,9 @@ msgstr "Ahunga"
 msgid "Dynamic group by"
 msgstr "KĀORE I RŌPŪNGIA MĀ"
 
-msgid "Dynamic group by is not supported on semantic views. Remove this display control to stop storing it."
+msgid ""
+"Dynamic group by is not supported on semantic views. Remove this display "
+"control to stop storing it."
 msgstr ""
 
 #, fuzzy
@@ -8227,6 +8555,12 @@ msgstr "E whakatika ana i te 1 tātari:"
 msgid "Editor"
 msgstr "Kaiwhakatika"
 
+msgid "Editor panel"
+msgstr ""
+
+msgid "Editor panel views"
+msgstr ""
+
 msgid "Editors"
 msgstr "Ngā kaiwhakatika"
 
@@ -8246,14 +8580,6 @@ msgstr "Kua hē te pūwaea o te pātengi raraunga, karekau pea rānei."
 #, python-format
 msgid "Either the username \"%(username)s\" or the password is incorrect."
 msgstr "Kua hē te ingoa kaiwhakamahi \"%(username)s\", te kupuhipa rānei."
-
-#, python-format
-msgid ""
-"Either the username \"%(username)s\", password, or database name "
-"\"%(database)s\" is incorrect."
-msgstr ""
-"Kua hē te ingoa kaiwhakamahi \"%(username)s\", te kupuhipa rānei, te "
-"ingoa pātengi raraunga \"%(database)s\" rānei."
 
 msgid "Either the username or the password is wrong."
 msgstr "Kua hē te ingoa kaiwhakamahi, te kupuhipa rānei."
@@ -8296,6 +8622,15 @@ msgstr "Waehere tāmau"
 msgid "Embed dashboard"
 msgstr "Tāmau papatohu"
 
+msgid "Embed this dashboard"
+msgstr ""
+
+msgid "Embed widget"
+msgstr ""
+
+msgid "Embed with Widget SDK"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -8309,6 +8644,26 @@ msgstr ""
 
 msgid "Embedded dashboard could not be deleted."
 msgstr "Kāore i taea te muku i te papatohu tāmau."
+
+msgid "Embedded guest credentials"
+msgstr ""
+
+msgid ""
+"Embedded guest credentials are invalid or incomplete. Provide all "
+"required fields or clear them to leave embedded viewers unconfigured."
+msgstr ""
+
+msgid ""
+"Embedded guest credentials can't be added or changed while the embedded "
+"credential fallback is turned off. Leave the stored credentials unchanged"
+" or clear them."
+msgstr ""
+
+msgid ""
+"Embedded guest credentials only apply to connections that use OAuth2 with"
+" \"Impersonate logged in user\" turned on. Configure OAuth2 client "
+"information and turn on impersonation, or clear the embedded credentials."
+msgstr ""
 
 msgid "Embedding deactivated."
 msgstr "Tāmau kua whakakore."
@@ -8463,6 +8818,10 @@ msgstr "Me muri te rā mutunga i te rā tīmata"
 msgid "Ends With"
 msgstr "Whānui tapa"
 
+#, python-format
+msgid "Ends with %s."
+msgstr ""
+
 #, fuzzy, python-format
 msgid "Ends with (ILIKE %x)"
 msgstr "Whānui tapa"
@@ -8559,6 +8918,12 @@ msgstr "Tāuru i te ingoa kaiwhakamahi o te kaiwhakamahi"
 #, python-format
 msgid "Enter the required %(dbModelName)s credentials"
 msgstr "Tāuru i ngā taipitopito %(dbModelName)s e hiahiatia ana"
+
+msgid ""
+"Enter the scopes allowed by your Snowflake integration, for example "
+"session:role:ANALYST refresh_token. Without a role scope, Snowflake uses "
+"the user's default role."
+msgstr ""
 
 msgid "Enter the unique project id for your database."
 msgstr "Tāuru i te id kaupapa ahurei mō tō pātengi raraunga."
@@ -8890,6 +9255,10 @@ msgstr "Whakawhānui"
 msgid "Expand %s"
 msgstr "Whakawhānuitia %s"
 
+#, python-format
+msgid "Expand %s level(s)"
+msgstr ""
+
 #, fuzzy
 msgid "Expand All"
 msgstr "Whakawhānui katoa"
@@ -8915,6 +9284,9 @@ msgstr "Whakawhānui rārangi"
 msgid "Expand settings"
 msgstr "Whakawhānui tautuhinga"
 
+msgid "Expand widget"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Expected geographic query data to be a list of records"
@@ -8933,6 +9305,14 @@ msgstr "Whakamātautau"
 #, fuzzy
 msgid "Expired"
 msgstr "Tūhura"
+
+#, python-format
+msgid "Expired %s"
+msgstr ""
+
+#, python-format
+msgid "Expires %s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -8953,10 +9333,6 @@ msgstr ""
 
 msgid "Explore"
 msgstr "Tūhura"
-
-#, python-format
-msgid "Explore - %(table)s"
-msgstr "Tūhura - %(table)s"
 
 msgid "Explore the result set in the data exploration view"
 msgstr "Tūhuratia te huinga hua i te tirohanga tūhuratanga raraunga"
@@ -9126,6 +9502,9 @@ msgstr "kāore e taea te noho kau"
 msgid "Expression evaluated — data not checked"
 msgstr "Kua arotakehia te kīanga — kāore ngā raraunga i tirohia"
 
+msgid "Expression is nested too deeply"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, it, zh]
 #, fuzzy, python-format
 msgid ""
@@ -9237,6 +9616,10 @@ msgstr "Tārua ki te papatopenga"
 #, fuzzy
 msgid "Failed to create API key"
 msgstr "I rahua te hanga i te pūrongo"
+
+#, python-format
+msgid "Failed to create API key: %s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -9404,10 +9787,6 @@ msgstr "I rahua te tiki i te momo aromatawai"
 msgid "Failed to revoke API key"
 msgstr "I rahua te whakamutua i te pātai."
 
-#, fuzzy
-msgid "Failed to save chart customization"
-msgstr "I rahua te uta i ngā raraunga kauwhata"
-
 msgid "Failed to save cross-filter scoping"
 msgstr "I rahua te tiaki i te korahi tātari-whiti"
 
@@ -9446,11 +9825,13 @@ msgstr "I rahua te penapena i ngā hua pātai. Tēnā koa ngana anō."
 msgid "Failed to tag items"
 msgstr "I rahua te tohu i ngā mea"
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
-# ja, pt, pt_BR, sl, zh]
-#, fuzzy, python-format
-msgid "Failed to trigger %(alertType)s \"%(alertName)s\": %(error)s"
-msgstr "I rahua te whakahohe i a %(alertType)s \"%(alertName)s\": %(error)s"
+#, python-format
+msgid "Failed to trigger alert \"%(alertName)s\": %(error)s"
+msgstr ""
+
+#, python-format
+msgid "Failed to trigger report \"%(alertName)s\": %(error)s"
+msgstr ""
 
 msgid "Failed to update report"
 msgstr "I rahua te whakahou i te pūrongo"
@@ -9600,6 +9981,10 @@ msgstr "Momo Tātari"
 msgid "Filter by"
 msgstr "Tātari mā"
 
+#, python-format
+msgid "Filter by %s"
+msgstr ""
+
 msgid "Filter charts"
 msgstr "Tātari kauwhata"
 
@@ -9667,6 +10052,16 @@ msgstr "Tātari i te hītori putanga"
 
 msgid "Filter your charts"
 msgstr "Tātari i ō kauwhata"
+
+#, python-format
+msgid "Filtered by another widget: %s"
+msgstr ""
+
+#, python-format
+msgid ""
+"Filtered by another widget: %s. Click to clear this widget's own "
+"selection: %s."
+msgstr ""
 
 msgid "Filters"
 msgstr "Tātari"
@@ -9827,6 +10222,11 @@ msgstr "Hāngai raraunga"
 #, fuzzy
 msgid "Fix the Extra JSON to edit certification"
 msgstr "Whakatikahia te JSON Atu hei whakatika i te whakamana"
+
+msgid ""
+"Fix the JSON errors below to edit colors here; your changes sync "
+"automatically once the JSON is valid again."
+msgstr ""
 
 msgid ""
 "Fix the trend line to the full time range specified in case filtered "
@@ -9995,6 +10395,9 @@ msgstr "Wareware kupuhipa"
 msgid "Forgot password?"
 msgstr "Wareware kupuhipa?"
 
+msgid "Form"
+msgstr ""
+
 msgid "Form data not found in cache, reverting to chart metadata."
 msgstr ""
 "Kāore i kitea ngā raraunga puka i te keteroki, e hoki ana ki te metadata "
@@ -10108,6 +10511,9 @@ msgstr "Ingoa katoa"
 msgid "Fullscreen is not supported in this browser."
 msgstr "Kāore anō kia tautokona te keri mā mō tēnei momo kauwhata"
 
+msgid "Fully expanded"
+msgstr ""
+
 msgid "Funnel Chart"
 msgstr "Kauwhata Kōrere"
 
@@ -10201,6 +10607,9 @@ msgstr ""
 "kua pūranga, hei mukua pūmau rānei, hei pātai rānei ki tētahi "
 "kaiwhakahaere mō te āwhina."
 
+msgid "Go to Secure extra"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Go to Welcome Page"
@@ -10279,6 +10688,9 @@ msgstr "Me whai uara te Rōpū Mā, Ine, Ine Ōrau rānei"
 msgid "Group Key"
 msgstr "Kī Rōpū"
 
+msgid "Group a dimension first"
+msgstr ""
+
 msgid "Group by"
 msgstr "Rōpū mā"
 
@@ -10293,6 +10705,12 @@ msgstr "Ingoa rōpū"
 #, fuzzy
 msgid "Group remaining as \"Others\""
 msgstr "Whakaropu i ngā toenga hei \"Ētahi Atu\""
+
+msgid ""
+"Group remaining as \"Others\" cannot be calculated for this metric on a "
+"semantic view. Turn it off, or choose a sum, count, minimum, or maximum "
+"metric."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -10336,6 +10754,9 @@ msgstr "Kāore e taea e te kaiwhakamahi manuhiri te whakarereke i te uta kauwhat
 #, fuzzy
 msgid "HTTP Path"
 msgstr "Ara HTTP"
+
+msgid "HTTPS will be used to connect to the Druid SQL endpoint."
+msgstr ""
 
 #. do-not-translate
 msgid "Handlebars"
@@ -10400,6 +10821,9 @@ msgstr "Huna papa"
 msgid "Hide password."
 msgstr "Huna kupuhipa."
 
+msgid "Hide the editor panel"
+msgstr ""
+
 msgid "Hides the Line for the time series"
 msgstr "Ka hunaia te Rārangi mō te raupapa wā"
 
@@ -10422,7 +10846,18 @@ msgstr "Te uara teitei mō ia wā."
 msgid "Histogram"
 msgstr "Kauwhata Auau"
 
-msgid "Hive requires a partition filter for this table. Add a filter on the partition column, or a time range on a column with a working partition mapping, and try again."
+msgid ""
+"Histogram is not yet supported on semantic views. Use a Bar or Table "
+"chart with an explicit count metric."
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid ""
+"Hive requires a partition filter for this table. Add a filter on the "
+"partition column, or a time range on a column with a working partition "
+"mapping, and try again."
 msgstr ""
 
 msgid "Home"
@@ -10430,6 +10865,9 @@ msgstr "Kāinga"
 
 msgid "Horizon Chart"
 msgstr "Kauwhata Pae Rangi"
+
+msgid "Horizon is not yet supported on semantic views. Use a Line or Bar chart."
+msgstr ""
 
 msgid "Horizontal"
 msgstr "Whakapae"
@@ -10466,11 +10904,29 @@ msgstr "Tahapa hāora"
 msgid "How do you want to enter service account credentials?"
 msgstr "Me pēhea koe ki te tomo i ngā taipitopito kaute ratonga?"
 
+msgid ""
+"How labels wider than the max width are shortened. \"Truncate\" cuts the "
+"label and adds an ellipsis. \"Break\" wraps the label onto additional "
+"lines."
+msgstr ""
+
 msgid "How many buckets should the data be grouped in."
 msgstr "Kia hia ngā peeke me rōpū ai ngā raraunga."
 
+msgid ""
+"How many column group levels to show expanded on initial load. Select "
+"\"Fully expanded\" (0) to show all levels. Select \"1\" to show only top-"
+"level columns (children collapsed)."
+msgstr ""
+
 msgid "How many periods into the future do we want to predict"
 msgstr "Kia hia ngā wā ki mua e hiahia ana tātou ki te matapae"
+
+msgid ""
+"How many row group levels to show expanded on initial load. Select "
+"\"Fully expanded\" (0) to show all levels. Select \"1\" to show only top-"
+"level rows (children collapsed)."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -10521,8 +10977,6 @@ msgstr "Id"
 msgid "Id of root node of the tree."
 msgstr "Id o te pona pākiaka o te rākau."
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
-#, fuzzy
 msgid ""
 "If Presto or Trino, all the queries in SQL Lab are going to be executed "
 "as the currently logged on user who must have permission to run them. If "
@@ -10531,19 +10985,10 @@ msgid ""
 "hive.server2.proxy.user property. If Databricks, uses OAuth2 to "
 "authenticate as the currently logged on user. If Snowflake or Google "
 "Sheets, and OAuth authentication is configured for the database, will run"
-" the queries as the currently logged on user via their own OAuth "
-"credentials."
+" the queries as the currently logged on user via their own OAuth2 "
+"credentials. Snowflake OAuth2 connections also require it for embedded "
+"guest credentials."
 msgstr ""
-"Mēnā he Presto, he Trino rānei, ka whakahaerehia ngā pātai katoa i roto i"
-" te SQL Lab hei kaiwhakamahi kua takiuru i tēnei wā, me whai whakaaetanga"
-" ia hei whakahaere i aua pātai. Mēnā he Hive, ā, kua whakahohea te "
-"hive.server2.enable.doAs, ka whakahaerehia ngā pātai hei pūkete ratonga, "
-"engari ka whakaahua i te kaiwhakamahi kua takiuru i tēnei wā mā te taonga"
-" hive.server2.proxy.user. Mēnā he Databricks, ka whakamahia te OAuth2 hei"
-" tuakiri hei kaiwhakamahi kua takiuru i tēnei wā. Mēnā he Snowflake, he "
-"Google Sheets rānei, ā, kua whirihorahia te whakamotuhēhēnga OAuth mō te "
-"pātengi raraunga, ka whakahaerehia ngā pātai hei kaiwhakamahi kua takiuru"
-" i tēnei wā mā ōna ake taipitopito OAuth."
 
 msgid "If a metric is specified, sorting will be done based on the metric value"
 msgstr "Mēnā kua tohua tētahi ine, ka mahia te kōmaka i runga i te uara ine"
@@ -10795,6 +11240,9 @@ msgstr "Whakawhānau korahi mai i te tātari wā"
 msgid "Initial tree depth"
 msgstr "Hōhonutanga tuatahi o te rākau"
 
+msgid "Inline"
+msgstr ""
+
 msgid "Inner Radius"
 msgstr "Pūtoro O Roto"
 
@@ -10866,6 +11314,11 @@ msgstr "Runga mauī"
 msgid "Inside top right"
 msgstr "Runga matau"
 
+msgid ""
+"Install the notification bot in the approved team before delivery. You "
+"can save this alert, but delivery requires an active installation."
+msgstr ""
+
 msgid "Intensity"
 msgstr "Kaha"
 
@@ -10879,6 +11332,9 @@ msgid "Intensity is the value multiplied by the weight to obtain the final weigh
 msgstr ""
 "Ko te Kaha te uara ka whakareaina ki te taumaha hei whiwhi i te taumaha "
 "whakamutunga"
+
+msgid "Interactive grid"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -10936,6 +11392,12 @@ msgstr ""
 msgid "Invalid SQL: %(error)s"
 msgstr "SQL muhu: %(error)s"
 
+msgid "Invalid Teams deployment configuration"
+msgstr ""
+
+msgid "Invalid Teams recipient configuration"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
 msgid "Invalid ad-hoc metric %(label)s: `expressionType` is missing"
@@ -10985,6 +11447,10 @@ msgstr "Kaiwhakahaere whakakōputu muhu: %(operator)s"
 
 msgid "Invalid currency code in saved metrics"
 msgstr "Waehere moni muhu i ngā ine kua tiakina"
+
+#, python-format
+msgid "Invalid dashboard id: %(id)s"
+msgstr ""
 
 msgid "Invalid date/timestamp format"
 msgstr "Hōputu rā/waitohu muhu"
@@ -11093,6 +11559,10 @@ msgstr "Kore e tika ana te tau tātari wā mō te pou %(column)s"
 #, fuzzy, python-format
 msgid "Invalid time range boundary for resample: %(value)s"
 msgstr "He rohe wā muhu mō te resample: %(value)s"
+
+#, python-format
+msgid "Invalid time range for %(column)s: %(message)s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -11273,6 +11743,9 @@ msgstr "Kī"
 msgid "Key Prefix"
 msgstr "Kūmua"
 
+msgid "Key pair"
+msgstr ""
+
 msgid "Keyboard shortcuts"
 msgstr "Pokatata papatuhi"
 
@@ -11298,6 +11771,12 @@ msgstr "Ihirangi Tapanga"
 
 msgid "Label Line"
 msgstr "Rārangi Tapanga"
+
+msgid "Label Max Width"
+msgstr ""
+
+msgid "Label Overflow"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, es]
 #, fuzzy
@@ -11789,6 +12268,9 @@ msgstr "Tīwae rārangi"
 msgid "Lines encoding"
 msgstr "Whakakohu rārangi"
 
+msgid "Link"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
 #, fuzzy
@@ -11836,6 +12318,15 @@ msgstr "Rārangi kua whakahouhia"
 #, fuzzy
 msgid "List view"
 msgstr "Rārangi Kaiwhakamahi"
+
+msgid "Literal filters require scalar values"
+msgstr ""
+
+msgid "Literal membership filters require a non-empty list of scalar values"
+msgstr ""
+
+msgid "Literal substring filters require a string column and value"
+msgstr ""
 
 msgid "Live render"
 msgstr "Whakaatu ora"
@@ -11888,12 +12379,18 @@ msgstr "E utaina ana ngā momo paparanga kiko…"
 msgid "Loading semantic layers…"
 msgstr "E utaina ana ngā paparanga kiko…"
 
+msgid "Loading the view shared with you…"
+msgstr ""
+
 #, fuzzy
 msgid "Loading timezones..."
 msgstr "E uta ana..."
 
 msgid "Loading..."
 msgstr "E uta ana..."
+
+msgid "Loading…"
+msgstr ""
 
 #, fuzzy
 msgid "Local"
@@ -11940,9 +12437,6 @@ msgstr "Tukutuku-x pūkete"
 
 msgid "Logarithmic y-axis"
 msgstr "Tukutuku-y pūkete"
-
-msgid "Login"
-msgstr "Takiuru"
 
 msgid "Login count"
 msgstr "Tatau takiuru"
@@ -12032,6 +12526,9 @@ msgstr "Matua"
 msgid "Main navigation"
 msgstr "Whakahihiko"
 
+msgid "Make draft"
+msgstr ""
+
 msgid ""
 "Make sure that the controls are configured properly and the datasource "
 "contains data for the selected time range"
@@ -12041,6 +12538,9 @@ msgstr ""
 
 msgid "Make the x-axis categorical"
 msgstr "Kia kāwai te tukutuku-x"
+
+msgid "Make this dashboard a draft?"
+msgstr ""
 
 msgid ""
 "Malformed request. slice_id or table_name and db_name arguments are "
@@ -12191,6 +12691,17 @@ msgstr ""
 "Ka tohu i ngā kauwhata i hangaia mā te kirimana matawhenua MCP kia mau "
 "tonu ai ngā tūmau manatoko a Explore."
 
+msgid ""
+"Marks the column as a time column for time range filters and time grains."
+" If the column type in the database is not a date or timestamp, set a "
+"Datetime format below: for strings it sets how time range filter values "
+"are written, and for epoch numbers (epoch_s, epoch_ms, epoch_us) it "
+"converts them to timestamps. A Datetime format does not convert a string "
+"column, so on some databases a time grain on it can fail or return wrong "
+"results; a calculated column that casts the value to a timestamp avoids "
+"this."
+msgstr ""
+
 msgid "Markup type"
 msgstr "Momo tohu"
 
@@ -12297,6 +12808,11 @@ msgstr "Uara rahi"
 
 msgid "Maximum value on the gauge axis"
 msgstr "Uara rahi i te tukutuku ine"
+
+msgid ""
+"Maximum width (in pixels) of each line of a slice label. Set to 0 for no "
+"limit."
+msgstr ""
 
 #, fuzzy
 msgid "Maximum width size of the path, in pixels or meters."
@@ -12628,6 +13144,10 @@ msgstr ""
 "Rahi pūtoro iti o te porohita, i ngā pika. I te huringa o te taumata "
 "topa, ka whakarite tēnei kia whakaute te porohita i tēnei pūtoro iti."
 
+#, python-format
+msgid "Minimum sample size: %s"
+msgstr ""
+
 msgid "Minimum threshold in percentage points for showing labels."
 msgstr "Paepae iti i ngā tohu ōrau mō te whakaatu i ngā tapanga."
 
@@ -12757,6 +13277,14 @@ msgstr "Tātari atu"
 msgid "MotherDuck token"
 msgstr "Tohu MotherDuck"
 
+#, python-format
+msgid "Move %s down"
+msgstr ""
+
+#, python-format
+msgid "Move %s up"
+msgstr ""
+
 msgid "Move group left"
 msgstr "Nuku rōpū ki maui"
 
@@ -12771,6 +13299,14 @@ msgstr "Neke anake"
 #, fuzzy
 msgid "Move mapping to this column →"
 msgstr "Nekehia te mahere ki tēnei tīwhiri →"
+
+#, python-format
+msgid "Move metric %s down"
+msgstr ""
+
+#, python-format
+msgid "Move metric %s up"
+msgstr ""
 
 msgid "Move only"
 msgstr "Neke anake"
@@ -12929,6 +13465,11 @@ msgstr "Tohua he ingoa mō tō pātengi raraunga"
 msgid "Name your folder and to edit it later, click on the folder name"
 msgstr "Ingoa tō kōpaki; hei tāpua i muri ake, pāwhiria te ingoa kōpaki"
 
+msgid ""
+"Named instances can't be entered as the host. Enter only the host and the"
+" port the instance listens on, or connect with a SQLAlchemy URI instead."
+msgstr ""
+
 #, fuzzy
 msgid "Native filter column is required"
 msgstr "E hiahiatia ana te uara tātari"
@@ -13008,6 +13549,11 @@ msgstr "Nightingale"
 msgid "Nightingale Rose Chart"
 msgstr "Kauwhata Rōhi Nightingale"
 
+msgid ""
+"Nightingale Rose is not yet supported on semantic views. Use a Line or "
+"Bar chart."
+msgstr ""
+
 msgid "No"
 msgstr "Kāo"
 
@@ -13061,6 +13607,9 @@ msgstr "Kāore anō he tohu"
 
 msgid "No applied filters"
 msgstr "Kāore he tātari kua whakahaeretia"
+
+msgid "No approved Teams destinations are configured. Contact your administrator."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, it, zh]
 #, fuzzy
@@ -13144,8 +13693,14 @@ msgstr "Kāore he pātengi raraunga e hāngai ana ki tō rapu"
 msgid "No description available."
 msgstr "Kāore he whakamārama wātea."
 
+msgid "No ending is available for this secret."
+msgstr ""
+
 msgid "No entities have this tag currently assigned"
 msgstr "Kāore he pūtahi kei te whai i tēnei tohu i tēnei wā"
+
+msgid "No extension provides a page with this name."
+msgstr ""
 
 msgid "No filter"
 msgstr "Kāore he tātari"
@@ -13178,6 +13733,9 @@ msgstr "Kāore he tātari kua tāpiritia ki tēnei papatohu i tēnei wā."
 msgid "No filters or customizations created yet"
 msgstr "Kāore anō he tātari, he whakaurunga rānei i hangaia"
 
+msgid "No filters yet"
+msgstr ""
+
 msgid "No form settings were maintained"
 msgstr "Kāore i puritia he tautuhinga puka"
 
@@ -13206,12 +13764,18 @@ msgstr "Kāore he tātari"
 msgid "No mapping"
 msgstr "Kāore he mahere"
 
+msgid "No matching datasets"
+msgstr ""
+
 msgid "No matching records found"
 msgstr "Kāore i kitea he rekoata hāngai"
 
 #, fuzzy
 msgid "No matching results found"
 msgstr "Kāore i kitea he rekoata hāngai"
+
+msgid "No matching widgets"
+msgstr ""
 
 #, fuzzy
 msgid "No multilayer deck.gl charts are currently added to this dashboard."
@@ -13282,6 +13846,9 @@ msgstr "Kāore i kitea he ine kua tiakina"
 msgid "No saved version to preview"
 msgstr "Kāore he putanga kua tiakina hei arokite"
 
+msgid "No saved versions yet."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "No selection modes are available for this control."
@@ -13318,6 +13885,13 @@ msgstr ""
 "Kāore he paparanga whakamārama e watea ana ki a koe. Pātaihia tō "
 "kaiwhakahaere kia whakatūria he paparanga whakamārama, kia whakaaetia "
 "rānei koe ki tētahi."
+
+#, python-format
+msgid "No semantic views were deleted because other assets depend on %s."
+msgstr ""
+
+msgid "No series available to customize yet."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -13473,8 +14047,17 @@ msgstr "Kāore i tāpiritia ki tētahi papatohu"
 msgid "Not all required fields are complete. Please provide the following:"
 msgstr "Kāore i oti ngā āpure katoa e hiahiatia ana. Tēnā whakarato i ēnei:"
 
+msgid "Not authorized"
+msgstr ""
+
 msgid "Not available"
 msgstr "Karekau e wātea ana"
+
+msgid "Not available while editing. Save or discard your changes to export."
+msgstr ""
+
+msgid "Not available yet"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -13509,6 +14092,12 @@ msgstr "Ehara i te kore"
 msgid "Not previewed yet"
 msgstr "Kāore anō kia arokitea"
 
+msgid "Not saved yet"
+msgstr ""
+
+msgid "Not saved:"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, es, fr,
 # it, ja, lv, pt, pt_BR, ro, ru, sl, sr, sr_Latn, ta, tr, uk]
 #, fuzzy
@@ -13521,11 +14110,35 @@ msgstr "Kāore i whakaohongia"
 msgid "Not up to date"
 msgstr "Kāore i te hou"
 
+#, python-format
+msgid "Nothing here is called “%s”."
+msgstr ""
+
 msgid "Nothing here yet"
 msgstr "Karekau he mea ki konei"
 
+msgid "Nothing in this carousel yet"
+msgstr ""
+
+msgid "Nothing in this tab yet"
+msgstr ""
+
+msgid "Nothing on the dashboard yet"
+msgstr ""
+
+msgid "Nothing on this slide yet"
+msgstr ""
+
+msgid "Nothing selected"
+msgstr ""
+
 msgid "Nothing triggered"
 msgstr "Karekau i whakaohongia"
+
+msgid ""
+"Nothing was changed, and nothing can be saved from here until the "
+"dashboard has loaded."
+msgstr ""
 
 msgid "Notification Method"
 msgstr "Tikanga Whakamōhio"
@@ -13706,6 +14319,9 @@ msgstr "Kua whakaweto"
 msgid "Offline"
 msgstr "Tuimotu"
 
+msgid "Older changes may be unavailable."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Older history exists but is beyond what can be shown here."
@@ -13817,6 +14433,10 @@ msgstr ""
 "Ko ngā wāhitau īmēra anake o ngā kaiwhakamahi hohe o nāianei e taea te "
 "whakamahi hei kaiwhiwhi."
 
+#, python-format
+msgid "Only editable as JSON, having no value to take a type from: %s"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
 #, fuzzy
@@ -13844,6 +14464,10 @@ msgstr "Ko ngā pātai kotahi anake e tautokona ana"
 #, fuzzy
 msgid "Only the default catalog is supported for this connection"
 msgstr "Te kātaloka taunoa me whakamahi mō te hononga."
+
+#, python-format
+msgid "Only the ending of secrets with at least %s characters is shown."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -13891,6 +14515,9 @@ msgstr "Ataata o ngā pōro, 0 he ataata katoa, 1 he kino"
 msgid "Opacity, expects values between 0 and 100"
 msgstr "Ataata, e tūmanako ana i ngā uara i waenga i te 0 me te 100"
 
+msgid "Open Dashboard V2"
+msgstr ""
+
 msgid "Open Datasource tab"
 msgstr "Huaki ripa Puna Raraunga"
 
@@ -13935,6 +14562,12 @@ msgstr "Huaki i SQL Lab"
 msgid "Open in SQL lab"
 msgstr "Huaki i SQL Lab"
 
+msgid "Open in Superset"
+msgstr ""
+
+msgid "Open page"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, ja]
 #, fuzzy
 msgid "Open price"
@@ -13945,6 +14578,9 @@ msgstr "Huaki pātai i SQL Lab"
 
 msgid "Opening value for each period."
 msgstr "Te uara whakatuwhera mō ia wā."
+
+msgid "Opens a page contributed by an extension."
+msgstr ""
 
 msgid ""
 "Operate the database in asynchronous mode, meaning that the queries are "
@@ -13971,6 +14607,11 @@ msgstr ""
 "Ihirangi CA_BUNDLE kōwhiringa hei manatoko i ngā tono HTTPS. Kei te wātea"
 " anake i ētahi pūkaha pātengi raraunga."
 
+msgid ""
+"Optional custom color for each range band, e.g. to match a brand palette."
+" Bands left unset use the default shading."
+msgstr ""
+
 msgid "Optional d3 date format string"
 msgstr "Aho hōputu rā d3 kōwhiringa"
 
@@ -13981,6 +14622,9 @@ msgid ""
 "Optional dimension used to split the chart into multiple candlestick "
 "series."
 msgstr "He matotoru kōwhiri hei wehe i te kauwhata ki ētahi raupapa kānara."
+
+msgid "Optional if your workgroup sets a result location."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, it, zh]
 #, fuzzy
@@ -14089,6 +14733,9 @@ msgstr "Pūtoro Waho"
 msgid "Outer edge of Pie chart"
 msgstr "Tapa waho o te kauwhata Pai"
 
+msgid "Outline"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, es]
 #, fuzzy
 msgid "Outside End"
@@ -14173,6 +14820,9 @@ msgstr "Rangatira"
 msgid "Overwrite text in the editor with a query on this table"
 msgstr "Rangatira"
 
+msgid "Overwrite with my version"
+msgstr ""
+
 msgid "Owned Created or Favored"
 msgstr "He muhu ngā rangatira"
 
@@ -14214,8 +14864,16 @@ msgstr "Ture tauira-anō Pandas"
 msgid "Page navigation"
 msgstr "Whakaarotautanga"
 
+msgid "Page not found"
+msgstr ""
+
 msgid "Paired t-test Table"
 msgstr "Tūtohi Tukutahi"
+
+msgid ""
+"Paired t-test is not yet supported on semantic views. Use a Table chart "
+"to inspect the metric by time."
+msgstr ""
 
 msgid "Pandas resample method"
 msgstr "Hapa tawhā"
@@ -14327,6 +14985,9 @@ msgstr "Whakahou"
 
 msgid "Paste Private Key here"
 msgstr "Whakapiri tō tohu urunga ki konei"
+
+msgid "Paste a new token into Secure extra and click Finish."
+msgstr ""
 
 msgid "Paste content of service credentials JSON file here"
 msgstr "Tauira"
@@ -14459,6 +15120,12 @@ msgstr "Tīpakohia tētahi ine mō te x, y me te rahi"
 msgid "Physical (table or view)"
 msgstr "Tīpakohia tētahi ine hei whakaatu"
 
+msgid ""
+"Pick a color for each interval band defined above by its upper bound. "
+"Charts saved with the legacy 1-indexed \"Interval colors\" text field "
+"keep following the chosen color scheme until an interval color is edited."
+msgstr ""
+
 msgid "Pick a dimension from which categorical colors are defined"
 msgstr ""
 "Tīpakohia he ingoa hei āwhina i a koe ki te tautuhi i tēnei pātengi "
@@ -14472,6 +15139,9 @@ msgstr "Tīpakohia kotahi ine, nui ake rānei"
 
 msgid "Pick a title for you annotation."
 msgstr "Tīpakohia tō reo tohu makau"
+
+msgid "Pick a widget on the canvas, or a row in the Outline, to edit it here."
+msgstr ""
 
 msgid ""
 "Pick one or more columns that should be shown in the annotation. If you "
@@ -14522,6 +15192,22 @@ msgstr "aratau whakatika"
 
 msgid "Pivot Table"
 msgstr "Kua Hurihuritia"
+
+msgid ""
+"Pivot Table has too many rollup levels for a semantic view. Remove row or"
+" column dimensions and try again."
+msgstr ""
+
+msgid ""
+"Pivot Table level reached the row limit on a semantic view; it may be "
+"complete or truncated. Add filters or remove row or column dimensions and"
+" try again."
+msgstr ""
+
+msgid ""
+"Pivot Table pagination is not supported on semantic views. Clear the row "
+"offset and try again."
+msgstr ""
 
 msgid "Pivot operation must include at least one aggregate"
 msgstr "Teitei pika o ia raupapa"
@@ -14657,9 +15343,6 @@ msgstr "Tukuna ngā rohe wā e rua (Mai i me Tae atu ki)"
 
 msgid "Please re-enter the password."
 msgstr "Tēnā tāuru anō te kupuhipa."
-
-msgid "Please re-export your file and try importing again"
-msgstr "Tēnā kaweatu-anō tō kōnae, ā, whakamātauhia anō te kawemai"
 
 msgid "Please reach out to the Chart Editor for assistance."
 msgid_plural "Please reach out to the Chart Editors for assistance."
@@ -14929,6 +15612,12 @@ msgstr "Kī Matawhā me te Kupuhipa"
 msgid "Private Key Password"
 msgstr "Kupuhipa Kī Matawhā"
 
+msgid "Private key (PEM)"
+msgstr ""
+
+msgid "Private key passphrase (optional)"
+msgstr ""
+
 msgid "Proceed"
 msgstr "Haere tonu"
 
@@ -14953,6 +15642,12 @@ msgstr "Kokenga"
 msgid "Project Id"
 msgstr "ID Kaupapa"
 
+msgid "Properties"
+msgstr ""
+
+msgid "Properties must be a JSON object."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Properties updated"
@@ -14972,6 +15667,9 @@ msgstr "Ngā rau i tohatohatia tūmatanui me tūmataiti"
 #, fuzzy
 msgid "Publicly shared sheets only"
 msgstr "Ngā rau i tohatohatia tūmatanui anake"
+
+msgid "Publish"
+msgstr ""
 
 msgid "Published"
 msgstr "Kua Whakaputaina"
@@ -15105,6 +15803,9 @@ msgstr "Korahi"
 msgid "Range Type"
 msgstr "MOMO AWHE"
 
+msgid "Range colors"
+msgstr ""
+
 msgid "Range filter"
 msgstr "Tātari korahi"
 
@@ -15141,6 +15842,14 @@ msgstr ""
 msgid "Raw records"
 msgstr "Rekoata mata"
 
+msgid "Re-enter the access token when changing the connection destination."
+msgstr ""
+
+msgid ""
+"Re-export the assets from a compatible Superset version, then retry with "
+"the new file."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [no refs]
 #, fuzzy
 msgid "Re-pick fields"
@@ -15150,6 +15859,9 @@ msgstr "Tīpako anō i ngā āpure"
 #, fuzzy
 msgid "Re-pick fields for this chart"
 msgstr "Tīpako anō i ngā āpure mō tēnei tūtohi"
+
+msgid "Read from the token's exp claim."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -15205,6 +15917,9 @@ msgstr "Tapawhā Rite"
 
 msgid "Recurring (every)"
 msgstr "Auau tonu (ia)"
+
+msgid "Redo"
+msgstr ""
 
 msgid "Redo the action"
 msgstr "Mahia anō te mahi"
@@ -15268,6 +15983,9 @@ msgstr "E whakahou ana i ngā kauwhata"
 
 msgid "Refreshing columns"
 msgstr "E whakahou ana i ngā tīwae"
+
+msgid "Region"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -15350,8 +16068,18 @@ msgstr "Uta anō i te metadata"
 msgid "Reload the page and try again to continue."
 msgstr "Uta anō i te whārangi ka whakamātau anō kia haere tonu."
 
+msgid ""
+"Reloading replaces what is on screen with the saved version. Overwriting "
+"replaces the saved version with what is on screen. Keep editing to decide"
+" later; saving will ask again."
+msgstr ""
+
 msgid "Remove"
 msgstr "Tango"
+
+#, python-format
+msgid "Remove %s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -15381,6 +16109,9 @@ msgstr "Momo Whakakitenga"
 msgid "Remove dependency"
 msgstr "Tango i te whakawhirinakitanga"
 
+msgid "Remove embedded guest credentials"
+msgstr ""
+
 #, fuzzy
 msgid "Remove filter"
 msgstr "Tango mea"
@@ -15400,6 +16131,10 @@ msgstr "Tango mea"
 #, fuzzy
 msgid "Remove mapping"
 msgstr "Tango i te mahere"
+
+#, python-format
+msgid "Remove metric %s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
@@ -15422,6 +16157,12 @@ msgstr "Tango pātai mai i te rārangi"
 #, fuzzy
 msgid "Remove sheet"
 msgstr "Tango i te pepa"
+
+msgid "Remove tab"
+msgstr ""
+
+msgid "Remove widget"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -15484,6 +16225,11 @@ msgid "Render columns in HTML format"
 msgstr "Whakaatu tīwae i te hōputu HTML"
 
 msgid ""
+"Render this widget in any React app with @apache-superset/widgets, inside"
+" a SupersetProvider."
+msgstr ""
+
+msgid ""
 "Renders table cells as HTML when applicable. For example, HTML <a> tags "
 "will be rendered as hyperlinks."
 msgstr ""
@@ -15504,6 +16250,10 @@ msgstr ""
 
 msgid "Report"
 msgstr "Pūrongo"
+
+#, python-format
+msgid "Report \"%(alertName)s\" triggered successfully"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -15751,6 +16501,11 @@ msgstr "E hiahiatia ana mehemea kei te whai kupuwhakauru kē tō pūkete"
 msgid "Required to mirror range filters, including the time range."
 msgstr "E hiahiatia ana hei whakaata i ngā tātari awhe, tae atu ki te awhe wā."
 
+msgid ""
+"Requires an OAuth2 client ID and secret, and “Impersonate logged in user”"
+" (Advanced → Security)."
+msgstr ""
+
 msgid "Resample"
 msgstr "Tauira-anō"
 
@@ -15776,6 +16531,10 @@ msgstr "Kōwhiri anō i ngā uara tātari kua tiakina"
 
 msgid "Reset"
 msgstr "Tautuhi anō"
+
+#, python-format
+msgid "Reset %s to default"
+msgstr ""
 
 #, fuzzy
 msgid "Reset Columns"
@@ -15810,6 +16569,9 @@ msgstr "Tautuhi anō i te kupuwhakauru"
 msgid "Reset state"
 msgstr "Tautuhi anō i te tūnga"
 
+msgid "Reset to default datetime column"
+msgstr ""
+
 #, fuzzy
 msgid "Reset to default folders?"
 msgstr "Whakahou i ngā uara taunoa"
@@ -15822,6 +16584,12 @@ msgstr "Tautuhi anō i tō kupuwhakauru %(app_name)s"
 #, fuzzy
 msgid "Resize"
 msgstr "Tautuhi anō"
+
+msgid "Resize the editor panel"
+msgstr ""
+
+msgid "Resize widget"
+msgstr ""
 
 msgid "Resource already has an attached report."
 msgstr "Kua tāpiritia kētia he pūrongo ki te rauemi."
@@ -15873,6 +16641,21 @@ msgid ""
 msgstr ""
 "Ka waihangahia he putanga hou ina whakahokia. Ka mau tonu tō hītori "
 "putanga o mua."
+
+#, python-format
+msgid ""
+"Restoring will remove %s chart added after this version from this "
+"dashboard. The chart itself will not be deleted."
+msgid_plural ""
+"Restoring will remove %s charts added after this version from this "
+"dashboard. The charts themselves will not be deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"Result aggregation is not supported for Pivot Tables on semantic views. "
+"Set Aggregation function to \"Use metric definition\"."
+msgstr ""
 
 msgid "Results"
 msgstr "Hua"
@@ -15934,6 +16717,9 @@ msgstr "Whakahuri Lat me Long"
 
 msgid "Reverse lat/long "
 msgstr "Whakahuri lat/long "
+
+msgid "Revert"
+msgstr ""
 
 #, fuzzy
 msgid "Revoke"
@@ -16116,6 +16902,10 @@ msgstr ""
 msgid "Rows"
 msgstr "Rārangi"
 
+#, python-format
+msgid "Rows %s–%s of %s"
+msgstr ""
+
 #, fuzzy
 msgid "Rows (vertical layout)"
 msgstr "Poutū (Mauī)"
@@ -16197,8 +16987,23 @@ msgstr "E Rere Ana"
 msgid "Running block %(block_num)s out of %(block_count)s"
 msgstr "E whakahaere ana i te kīanga %(block_num)s i waho o %(block_count)s"
 
+msgid ""
+"S3 location where Athena query results are stored, e.g. s3://my-bucket"
+"/athena-results/. Can be left empty when the work group defines a query "
+"result location or uses managed query results."
+msgstr ""
+
+msgid "S3 query results location"
+msgstr ""
+
 msgid "SAT"
 msgstr "HĀT"
+
+msgid ""
+"SDK export from classic charts supports Big Number Total with one saved "
+"metric and no active filters. To embed a different visualization, create "
+"a widget in Dashboard V2 and choose Embed widget."
+msgstr ""
 
 msgid "SEP"
 msgstr "MAH"
@@ -16351,6 +17156,12 @@ msgstr "Rerekētanga Tauira"
 msgid "Sample input"
 msgstr "Tāurunga tauira"
 
+msgid "Sample size"
+msgstr ""
+
+msgid "Sample size unavailable"
+msgstr ""
+
 msgid "Samples"
 msgstr "Tauira"
 
@@ -16413,6 +17224,12 @@ msgstr "Tiaki hei:"
 msgid "Save changes"
 msgstr "Tiaki huringa"
 
+msgid "Save changes before publishing"
+msgstr ""
+
+msgid "Save changes to this dashboard?"
+msgstr ""
+
 #, fuzzy
 msgid "Save changes to your chart?"
 msgstr "Tiaki huringa"
@@ -16435,6 +17252,9 @@ msgstr "Tiaki papatohu"
 
 msgid "Save dataset"
 msgstr "Tiaki rārangi raraunga"
+
+msgid "Save for embedding"
+msgstr ""
 
 msgid "Save for this session"
 msgstr "Tiaki mō tēnei wātaka"
@@ -16474,6 +17294,11 @@ msgstr ""
 "te arotake ki ngā tīwekaweka kua tiakina, ā, e whakamahi ana tēnei mahere"
 " i tētahi kāore anō kia tiakina."
 
+msgid ""
+"Save the widget to get an id. The server then runs the saved definition "
+"and the host cannot change it."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
 #, fuzzy
@@ -16484,6 +17309,9 @@ msgid "Save this query as a virtual dataset to continue exploring"
 msgstr ""
 "Tiakihia tēnei pātai hei rārangi raraunga mariko hei haere tonu i te "
 "tūhuratanga"
+
+msgid "Save widget"
+msgstr ""
 
 msgid "Saved"
 msgstr "Kua Tiakina"
@@ -16707,6 +17535,18 @@ msgstr "Rapu tīwae"
 msgid "Search columns..."
 msgstr "Rapu tīwae"
 
+msgid "Search components"
+msgstr ""
+
+msgid "Search components…"
+msgstr ""
+
+msgid "Search datasets"
+msgstr ""
+
+msgid "Search datasets…"
+msgstr ""
+
 msgid "Search editors"
 msgstr "Rapua ngā kaiwhakatika"
 
@@ -16746,6 +17586,9 @@ msgstr "Ine Tuarua"
 
 msgid "Secondary currency format"
 msgstr "Hōputu moni tuarua"
+
+msgid "Secondary text"
+msgstr ""
 
 msgid "Secondary y-axis Bounds"
 msgstr "Rohe tukutuku-y Tuarua"
@@ -16940,6 +17783,9 @@ msgstr "Tīpakohia ngā raraunga katoa"
 
 msgid "Select all items"
 msgstr "Tīpakohia ngā mea katoa"
+
+msgid "Select an approved Teams channel"
+msgstr ""
 
 msgid "Select catalog or type to search catalogs"
 msgstr "Tīpakohia kātaloka, pato rānei hei rapu kātaloka"
@@ -17351,6 +18197,9 @@ msgstr "Ngā Tirohanga Tikanga"
 #, fuzzy
 msgid "Semantic cache"
 msgstr "Keteroki tikanga"
+
+msgid "Semantic colors"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -18006,6 +18855,9 @@ msgstr "Whakaatu rārangi wehe"
 msgid "Show summary"
 msgstr "Whakaatu whakarāpopototanga"
 
+msgid "Show the editor panel"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Show the main ticks on axes."
@@ -18175,6 +19027,10 @@ msgstr "I karotia %d tūāhua pūnaha e kore nei e taea te muku"
 msgid "Slice Id"
 msgstr "Whānui rārangi"
 
+#, python-format
+msgid "Slide %s"
+msgstr ""
+
 #, fuzzy
 msgid "Slider"
 msgstr "Mārō"
@@ -18312,6 +19168,11 @@ msgstr ""
 " whakatika, katia tēnei kōrero, ka whakatuwhera anō i te huinga raraunga "
 "ki te whakamahi anō i a rātou."
 
+msgid ""
+"Someone saved this dashboard after you opened it. Your changes have not "
+"been saved."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
 #, fuzzy
@@ -18371,6 +19232,9 @@ msgstr "Aroha mai, i hē tētahi mea. Whakamātauhia anō ā muri ake nei."
 #, python-format
 msgid "Sorry, there was an error saving this %s: %s"
 msgstr "Aroha mai, i puta he hapa i te tiakitanga o tēnei %s: %s"
+
+msgid "Sorry, there was an error saving this dashboard"
+msgstr ""
 
 #, python-format
 msgid "Sorry, there was an error saving this dashboard: %s"
@@ -18597,6 +19461,9 @@ msgstr "Koki tīmata"
 msgid "Start at (UTC)"
 msgstr "Tīmata i (UTC)"
 
+msgid "Start building"
+msgstr ""
+
 msgid "Start date"
 msgstr "Rā tīmata"
 
@@ -18725,6 +19592,10 @@ msgstr ""
 "Kua neke ake te kī rongoā i te roa nui rawa e whakaaetia ana, e "
 "%(max_length)d ngā tohu."
 
+#, python-format
+msgid "Stored at %s. Edits to Secure extra above are not reflected until saved."
+msgstr ""
+
 msgid "Stream"
 msgstr "Rere"
 
@@ -18754,6 +19625,9 @@ msgstr "Kua Whakapāhia"
 
 msgid "Structural"
 msgstr "Hangahanga"
+
+msgid "Structure"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -18899,6 +19773,11 @@ msgstr "Tuhinga SDK Tāmau Superset."
 msgid "Superset chart"
 msgstr "Kauwhata Superset"
 
+msgid ""
+"Superset could not reach the database. Check the host, port, network "
+"access, and database availability, then retry the import."
+msgstr ""
+
 #, fuzzy
 msgid "Superset docs link"
 msgstr "Kauwhata Superset"
@@ -19018,6 +19897,10 @@ msgstr "Kia kaua te TTL e neke ake i te %(max_ttl)d hēkona."
 
 msgid "TUE"
 msgstr "TŪR"
+
+#, python-format
+msgid "Tab %s"
+msgstr ""
 
 msgid "Tab name"
 msgstr "Ingoa ripa"
@@ -19209,6 +20092,32 @@ msgstr ""
 "Ka puta ngā mahi ki konei i te wā e whakahaerehia ana ngā mahi "
 "papakupenga."
 
+msgid ""
+"Teams delivery is unavailable. Contact your administrator to check the "
+"integration configuration and optional Teams dependency."
+msgstr ""
+
+msgid "Teams delivery requires an alert with attachments disabled."
+msgstr ""
+
+msgid "Teams deployment is not configured"
+msgstr ""
+
+msgid "Teams destination"
+msgstr ""
+
+msgid "Teams destination is not approved"
+msgstr ""
+
+msgid "Teams destination keys must be unique within a schedule"
+msgstr ""
+
+msgid "Teams recipients require an alert schedule"
+msgstr ""
+
+msgid "Teams recipients require disabled attachments (NONE format)"
+msgstr ""
+
 msgid "Template"
 msgstr "Tauira"
 
@@ -19251,6 +20160,9 @@ msgid ""
 msgstr ""
 "Hono tauira, ka taea te whakauru i {{ metric }}, i ētahi atu uara rānei "
 "mai i ngā whakahaere."
+
+msgid "Templates"
+msgstr ""
 
 msgid "Temporal X-Axis"
 msgstr "Tukutuku-X Wā"
@@ -19297,11 +20209,12 @@ msgstr "Kupu tāmautia i te īmēra"
 msgid "The %(aggregate)s aggregate is not supported on this database"
 msgstr "Kāore te whakatōpū %(aggregate)s e tautokona i tēnei pātengi raraunga"
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
-# ja, pt, pt_BR, sl, zh]
-#, fuzzy, python-format
-msgid "The %(key)s in metadata_cache_timeout must be a non-negative integer."
-msgstr "Me tau tōpū e kore e kōaro te %(key)s i metadata_cache_timeout."
+#, python-format
+msgid ""
+"The %(key)s in metadata_cache_timeout must be a non-negative integer, but"
+" received %(value)s. Enter a whole number of seconds (0 or greater) under"
+" Advanced > Performance."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -19438,8 +20351,21 @@ msgstr ""
 "Ka whai te kauwhata Sankey i te nekeneke me te whakaahua o ngā uara puta "
 "noa"
 
+msgid ""
+"The Snowflake connection could not be established. Check the account "
+"identifier, connection address, network access, and authentication "
+"settings, then retry the import."
+msgstr ""
+
 msgid "The URL is missing the dataset_id or slice_id parameters."
 msgstr "Kei te ngaro i te URL ngā tawhā dataset_id, slice_id rānei."
+
+msgid ""
+"The X-axis is a SQL expression, so time range filtering is not applied "
+"automatically. Without a time filter, queries may scan the entire table. "
+"Add a filter on your dataset's time column in the Filters section to "
+"limit the rows read."
+msgstr ""
 
 msgid "The X-axis is not on the filters list"
 msgstr "Kāore te tukutuku-X i runga i te rārangi tātari"
@@ -19457,6 +20383,16 @@ msgstr ""
 #, fuzzy, python-format
 msgid "The `%(field)s` field must be a string."
 msgstr "Me aho te āpure `%(field)s`."
+
+#, python-format
+msgid "The `%(operation)s` post-processing operation failed: %(message)s"
+msgstr ""
+
+#, python-format
+msgid ""
+"The `%(operation)s` post-processing operation references a column or "
+"level that is not in the query result: %(name)s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -19478,8 +20414,21 @@ msgstr "Kua tiakina te tohu"
 msgid "The annotation has been updated"
 msgstr "Kua whakahouhia te tohu"
 
+msgid ""
+"The asset configuration is invalid. Review this file's fields and "
+"references. Re-export the assets from a compatible Superset version, then"
+" retry with the new file."
+msgstr ""
+
 msgid "The background color of the charts."
 msgstr "Te tae papamuri o ngā kauwhata."
+
+#, python-format
+msgid ""
+"The bundle is missing a %(asset_type)s required by an imported asset. Re-"
+"export the dashboard with its dependencies from a compatible Superset "
+"version, then retry."
+msgstr ""
 
 msgid ""
 "The category of source nodes used to assign colors. If a node is "
@@ -19627,6 +20576,13 @@ msgstr ""
 "Kāore i taea te tautuhi i te putanga o nāianei. Kāore e wātea mō te wā "
 "poto te whakahoki."
 
+#, python-format
+msgid ""
+"The custom SQL expression %(expression)s could not be run against this "
+"dataset's database: %(error)s. Check that it only uses columns and "
+"functions this database supports."
+msgstr ""
+
 msgid "The dashboard has been saved"
 msgstr "Kua tiakina te papatohu"
 
@@ -19639,6 +20595,14 @@ msgstr ""
 "Ko te papa tirohanga e whāia ana e tēnei pūrongo kua mukua. Whakahokia te"
 " papa tirohanga, rānei whakahouhia te pūrongo kia tohu ki tētahi papa "
 "tirohanga e kaha ana."
+
+msgid "The dashboard was changed by someone else. Reload it before saving again."
+msgstr ""
+
+msgid ""
+"The dashboard was changed while it was being restored. Try the restore "
+"again."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
@@ -19658,11 +20622,32 @@ msgstr ""
 "Kua kore e wātea ngā raraunga i hangaia ai tēnei putanga, nō reira kāore "
 "e taea te arokite"
 
+msgid ""
+"The database TLS connection failed. Ask an administrator to check the "
+"certificate and connection security settings, then retry."
+msgstr ""
+
+msgid ""
+"The database account does not have the required permissions. Ask a "
+"database administrator to grant access to the required database, schema, "
+"and tables, then retry."
+msgstr ""
+
 msgid "The database columns that contains lines information"
 msgstr "Ngā tīwae pātengi raraunga kei roto ngā mōhiohio rārangi"
 
+msgid ""
+"The database connection timed out. Check database availability and "
+"network access, then retry the import."
+msgstr ""
+
 msgid "The database could not be found"
 msgstr "Kāore i kitea te pātengi raraunga"
+
+msgid ""
+"The database driver could not be loaded. Ask an administrator to install "
+"the required driver, then retry the import."
+msgstr ""
 
 msgid "The database is currently running too many queries."
 msgstr "Kei te rere te tini rawa o ngā pātai i te pātengi raraunga i tēnei wā."
@@ -19677,6 +20662,17 @@ msgstr ""
 "Kāore i kitea te pātengi raraunga kua tohutorohia i tēnei pātai. Tēnā "
 "whakapā atu ki tētahi kaiwhakahaere mō te āwhina, whakamātauhia anō "
 "rānei."
+
+msgid ""
+"The database rejected the connection credentials or required connection "
+"details are missing. Check the database authentication settings and test "
+"the connection, then retry the import."
+msgstr ""
+
+msgid ""
+"The database requires authorization. Open the database connection, sign "
+"in with its authentication provider, then retry the import."
+msgstr ""
 
 msgid "The database returned an unexpected error."
 msgstr "I whakahoki mai te pātengi raraunga i tētahi hapa ohorere."
@@ -19730,6 +20726,12 @@ msgstr "Ka pā te whirihora rārangi raraunga kua whakaaturia ki konei"
 msgid "The dataset has been saved"
 msgstr "Kua tiakina te rārangi raraunga"
 
+msgid ""
+"The dataset uses a catalog that this connection does not allow. Use the "
+"connection's default catalog, or ask an administrator to enable access to"
+" the required catalog."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -19782,8 +20784,17 @@ msgstr ""
 "Te roa o te wā i ngā hēkona i mua i te whakamuhutanga o te keteroki. "
 "Tautuhia ki -1 hei poke i te keteroki."
 
+msgid ""
+"The embedded guest private key could not be read. Provide a PEM private "
+"key and its correct passphrase (leave the passphrase empty for an "
+"unencrypted key)."
+msgstr ""
+
 msgid "The encoding format of the lines"
 msgstr "Te hōputu whakakohu o ngā rārangi"
+
+msgid "The ending is hidden because the secret is too short."
+msgstr ""
 
 msgid ""
 "The engine_params object gets unpacked into the sqlalchemy.create_engine "
@@ -19798,6 +20809,11 @@ msgstr "Te pūmahi hei tatau i ngā rahi katoa mai. \"EXP\" anake"
 #, fuzzy, python-format
 msgid "The extension %(id)s could not be loaded."
 msgstr "Kāore i taea te uta te toronga %(id)s."
+
+msgid ""
+"The extension may not be installed, may be switched off, or may have "
+"failed to load. Check the browser console and the Extensions screen."
+msgstr ""
 
 msgid ""
 "The extent of the map on application start. FIT DATA automatically sets "
@@ -19815,6 +20831,16 @@ msgstr ""
 msgid "The feature property to use for point labels"
 msgstr "Ko te āhuatanga o te tūemi hei whakamahi mō ngā tapanga tohu"
 
+msgid ""
+"The filters from the link you opened could not be loaded, so this link "
+"shares the default view."
+msgstr ""
+
+msgid ""
+"The filters from this link have expired, so you’re seeing the default "
+"view."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, it, zh]
 #, fuzzy
 msgid "The following charts could not be exported:"
@@ -19826,6 +20852,12 @@ msgid ""
 "The following charts were omitted because an error occurred while "
 "exporting them:"
 msgstr "I whakarērea ēnei mahere nā te hapa i te kaweake:"
+
+msgid ""
+"The following charts were omitted because their chart type is not yet "
+"supported on semantic views. To include them, switch each chart to a "
+"supported type such as Table, Bar or Line."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -19974,6 +21006,10 @@ msgstr "I hangaia te hononga engari kāore i taea te kape: %s"
 
 msgid "The lower limit of the threshold range of the Isoband"
 msgstr "Te tepe raro o te awhe paepae o te Isoband"
+
+#, python-format
+msgid "The mapping returns to the default datetime column (%(column)s)."
+msgstr ""
 
 msgid ""
 "The maximum number of subdivisions of each group; lower values are pruned"
@@ -20135,55 +21171,31 @@ msgstr "I tiakina pai tēnei papatohu."
 
 msgid ""
 "The passwords for the databases below are needed in order to import them "
-"together with the charts. Please note that the \"Secure Extra\" and "
-"\"Certificate\" sections of the database configuration are not present in"
-" export files, and should be added manually after the import if they are "
-"needed."
+"together with the charts. Please note that the \"Certificate\" section of"
+" the database configuration is not present in export files, and should be"
+" added manually after the import if it is needed."
 msgstr ""
-"E hiahiatia ana ngā kupuhipa mō ngā pātengi raraunga i raro nei hei "
-"kawemai i a rātou tahi me ngā kauwhata. Tēnā kia mōhio karekau ngā "
-"wāhanga \"Taapiri Haumaru\" me \"Tiwhikete\" o te whirihora pātengi "
-"raraunga i roto i ngā kōnae kaweatu, ā, me tāpiri ā-ringa i muri i te "
-"kawemai mēnā e hiahiatia ana."
 
 msgid ""
 "The passwords for the databases below are needed in order to import them "
-"together with the dashboards. Please note that the \"Secure Extra\" and "
-"\"Certificate\" sections of the database configuration are not present in"
-" export files, and should be added manually after the import if they are "
-"needed."
+"together with the dashboards. Please note that the \"Certificate\" "
+"section of the database configuration is not present in export files, and"
+" should be added manually after the import if it is needed."
 msgstr ""
-"E hiahiatia ana ngā kupuhipa mō ngā pātengi raraunga i raro nei hei "
-"kawemai i a rātou tahi me ngā papatohu. Tēnā kia mōhio karekau ngā "
-"wāhanga \"Taapiri Haumaru\" me \"Tiwhikete\" o te whirihora pātengi "
-"raraunga i roto i ngā kōnae kaweatu, ā, me tāpiri ā-ringa i muri i te "
-"kawemai mēnā e hiahiatia ana."
 
 msgid ""
 "The passwords for the databases below are needed in order to import them "
-"together with the datasets. Please note that the \"Secure Extra\" and "
-"\"Certificate\" sections of the database configuration are not present in"
-" export files, and should be added manually after the import if they are "
-"needed."
+"together with the datasets. Please note that the \"Certificate\" section "
+"of the database configuration is not present in export files, and should "
+"be added manually after the import if it is needed."
 msgstr ""
-"E hiahiatia ana ngā kupuhipa mō ngā pātengi raraunga i raro nei hei "
-"kawemai i a rātou tahi me ngā rārangi raraunga. Tēnā kia mōhio karekau "
-"ngā wāhanga \"Taapiri Haumaru\" me \"Tiwhikete\" o te whirihora pātengi "
-"raraunga i roto i ngā kōnae kaweatu, ā, me tāpiri ā-ringa i muri i te "
-"kawemai mēnā e hiahiatia ana."
 
 msgid ""
 "The passwords for the databases below are needed in order to import them "
-"together with the saved queries. Please note that the \"Secure Extra\" "
-"and \"Certificate\" sections of the database configuration are not "
-"present in export files, and should be added manually after the import if"
-" they are needed."
+"together with the saved queries. Please note that the \"Certificate\" "
+"section of the database configuration is not present in export files, and"
+" should be added manually after the import if it is needed."
 msgstr ""
-"E hiahiatia ana ngā kupuhipa mō ngā pātengi raraunga i raro nei hei "
-"kawemai i a rātou tahi me ngā pātai kua tiakina. Tēnā kia mōhio karekau "
-"ngā wāhanga \"Taapiri Haumaru\" me \"Tiwhikete\" o te whirihora pātengi "
-"raraunga i roto i ngā kōnae kaweatu, ā, me tāpiri ā-ringa i muri i te "
-"kawemai mēnā e hiahiatia ana."
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -20400,6 +21412,11 @@ msgstr ""
 "Ka whakaatu te kītukutuku whai rawa i tētahi rārangi o ngā raupapa katoa "
 "mō taua tohu wā"
 
+msgid ""
+"The revision this change is based on is required: send it in an If-Match "
+"header or as base_revision."
+msgstr ""
+
 msgid "The rich tooltip shows a list of all series for that point in time"
 msgstr ""
 "I tae ki te tepe rārangi kua tautuhia mō te kauwhata. Ka taea pea e te "
@@ -20478,16 +21495,12 @@ msgstr "Kua tikiake te hopuataata."
 msgid "The screenshot is being generated. Please, do not leave the page."
 msgstr "Kei te hangaia te hopuataata. Tēnā kaua e waiho i te whārangi."
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
-#, fuzzy, python-format
+#, python-format
 msgid ""
-"The selected %(type)s are linked to %(charts)s on %(dashboards)s. "
+"The selected %(type)s are linked to %(charts)s and %(dashboards)s. "
 "Archiving them will make dependent charts unavailable until they are "
 "recovered."
 msgstr ""
-"Kua honoa ngā %(type)s i tīpakohia ki %(charts)s i runga i "
-"%(dashboards)s. Mēnā ka pūrangatia, ka kore e wātea ngā tūtohi "
-"whakawhirinaki kia whakahokia mai rānei."
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -20499,14 +21512,11 @@ msgstr ""
 "pūrangatia, ka kore e wātea ngā tūtohi whakawhirinaki kia whakahokia mai "
 "rānei."
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
-#, fuzzy, python-format
+#, python-format
 msgid ""
-"The selected %s are linked to %s on %s. Deleting them will break those "
+"The selected %s are linked to %s and %s. Deleting them will break those "
 "objects."
 msgstr ""
-"Kua honoa ngā %s i tīpakohia ki %s i runga i %s. Mēnā ka mukua, ka pakaru"
-" aua tūemi."
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -20560,6 +21570,20 @@ msgstr "Te rahi o te pūtau tapawhā rite, i ngā pika"
 
 msgid "The slope to compute all sizes from. \"LINEAR\" only"
 msgstr "Te taha hei tatau i ngā rahi katoa. \"LINEAR\" anake"
+
+#, python-format
+msgid "The stored %s expired on %s."
+msgstr ""
+
+#, python-format
+msgid "The stored %s expires in %s day (%s)."
+msgid_plural "The stored %s expires in %s days (%s)."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "The stored %s expires today at %s."
+msgstr ""
 
 msgid "The submitted payload failed validation."
 msgstr "I rahua te manatokotanga o te uta kua tukuna."
@@ -20659,6 +21683,14 @@ msgstr ""
 msgid "The time unit used for the grouping of blocks"
 msgstr "Te waeine wā ka whakamahia mō te rōpūtanga o ngā poraka"
 
+#, python-format
+msgid "The token expired on %s."
+msgstr ""
+
+#, python-format
+msgid "The token expires on %s."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -20727,7 +21759,11 @@ msgstr ""
 "katoa."
 
 #, python-format
-msgid "The transform returned %(returned)s for %(column)s, which is %(kind)s. Mirrored filters on this mapping would fail at the database. Return a value compatible with %(type)s; use an explicit CAST in the transform if appropriate."
+msgid ""
+"The transform returned %(returned)s for %(column)s, which is %(kind)s. "
+"Mirrored filters on this mapping would fail at the database. Return a "
+"value compatible with %(type)s; use an explicit CAST in the transform if "
+"appropriate."
 msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
@@ -20741,7 +21777,9 @@ msgstr ""
 "tēnei pātengi raraunga te tuhi ki tētahi pātai hei uara %(type)s me te "
 "kore e whakarereke. E kore e whakaatatia ngā tātari o tēnei mahere."
 
-msgid "The transform returned NULL for one or more preview values, so no partition filter was generated."
+msgid ""
+"The transform returned NULL for one or more preview values, so no "
+"partition filter was generated."
 msgstr ""
 
 #, fuzzy
@@ -20852,11 +21890,15 @@ msgstr ""
 "wāhanga motuhake, ka rongoātia te hua, nā reira ka tārewa te kupu "
 "whakaaturanga i puta i tētahi whakaahua o taua wā."
 
-msgid "The value transform could not be parsed. Fix the expression to preview it. Filters will not be mirrored while it is invalid."
+msgid ""
+"The value transform could not be parsed. Fix the expression to preview "
+"it. Filters will not be mirrored while it is invalid."
 msgstr ""
 
 #, python-format
-msgid "The value transform could not be parsed: %(detail)s Fix the expression to preview it. Filters will not be mirrored while it is invalid."
+msgid ""
+"The value transform could not be parsed: %(detail)s Fix the expression to"
+" preview it. Filters will not be mirrored while it is invalid."
 msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
@@ -20895,6 +21937,13 @@ msgstr "Te putanga o te ratonga"
 #, fuzzy
 msgid "The view configuration must be a JSON object."
 msgstr "Me tauira JSON te whirihora tirohanga."
+
+msgid ""
+"The virtual dataset query could not be safely parsed, so the tables it "
+"references cannot be resolved. Qualify tables explicitly and avoid "
+"dynamic SQL or statements that change the default schema (e.g. USE, "
+"search_path)."
+msgstr ""
 
 msgid "The visible title of the layer"
 msgstr "Te taitara kite o te papa"
@@ -20979,6 +22028,9 @@ msgstr "Kāore he waeine kua tāpiritia ki tēnei ripa"
 
 msgid "There are no filters in this dashboard."
 msgstr "Kāore he tātari i roto i tēnei papatohu."
+
+msgid "There are no widgets on this dashboard to embed yet."
+msgstr ""
 
 msgid "There are unsaved changes."
 msgstr "He huringa kāore anō kia tiakina."
@@ -21314,6 +22366,11 @@ msgstr ""
 msgid "These are the datasets this filter will be applied to."
 msgstr "Ko ēnei ngā rārangi raraunga ka whakahaeretia ki reira tēnei tātari."
 
+msgid ""
+"These belong to the dashboard rather than to its contents. Nothing here "
+"is saved yet — the builder holds them in memory."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
 msgid ""
@@ -21324,15 +22381,11 @@ msgstr ""
 "kaiwhakahaere anake te mōhio ki te whakarerekē i ōna ihirangi; whakaritea"
 " te āpure Whakahaere Hei ki tō ake kaute hei whakarerekē i tēnei."
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
-#, fuzzy, python-format
+#, python-format
 msgid ""
-"This %(type)s is linked to %(charts)s on %(dashboards)s. Archiving it "
+"This %(type)s is linked to %(charts)s and %(dashboards)s. Archiving it "
 "will make dependent charts unavailable until it is recovered."
 msgstr ""
-"Kua hono tēnei %(type)s ki %(charts)s i runga i %(dashboards)s. Mā te "
-"whakapūranga i a ia ka kore e watea ngā tūtohi e whakawhirinaki ana ki a "
-"ia kia whakahokia ra ano ia."
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -21400,6 +22453,12 @@ msgstr ""
 "rānei i te tirohanga papatohu. Kua whakaaturia ki konei hei tohutoro me "
 "ngā kaiwhakamahi kaha ka hiahia pea ki te huri i ētahi tawhā motuhake."
 
+msgid ""
+"This React metric tile queries the same saved metric using the Superset "
+"session of the viewer. The SDK controls its number formatting and "
+"appearance."
+msgstr ""
+
 #, python-format
 msgid "This action will permanently delete %s."
 msgstr "Mā tēnei mahi ka mukua pūmau %s."
@@ -21450,6 +22509,13 @@ msgstr ""
 "Ka taea e tēnei te noho hei wāhitau IP (hei tauira 127.0.0.1), hei ingoa "
 "rohe rānei (hei tauira mydatabase.com)."
 
+msgid ""
+"This can be either an IP address (e.g. 127.0.0.1) or a domain name (e.g. "
+"mydatabase.com). For a named instance (host\\INSTANCE), enter only the "
+"host here and the port the instance listens on below, or connect with a "
+"SQLAlchemy URI instead."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [no refs]
 #, fuzzy
 msgid "This cannot be undone."
@@ -21476,8 +22542,21 @@ msgstr ""
 "Ka whakahaeretia e tēnei kauwhata ngā tātari-whiti ki ngā kauwhata kei ō "
 "rātou rārangi raraunga he tīwae me te ingoa ōrite."
 
+msgid ""
+"This chart can't be shown here because its database connection isn't set "
+"up for embedded dashboards. Please contact the dashboard's owner."
+msgstr ""
+
 msgid "This chart has been moved to a different filter scope."
 msgstr "Kua nekehia tēnei kauwhata ki tētahi korahi tātari rerekē."
+
+msgid "This chart is archived or unavailable."
+msgstr ""
+
+msgid ""
+"This chart is archived or unavailable. An editor can restore archived "
+"charts from Recently Archived."
+msgstr ""
 
 #, fuzzy
 msgid "This chart is managed externally and can't be overwritten in Superset."
@@ -21511,6 +22590,11 @@ msgstr "Kāore tēnei tūtohi i te noho tonu."
 #, fuzzy
 msgid "This chart only"
 msgstr "Ko tēnei tūtohi anake"
+
+msgid ""
+"This chart uses legacy color positions past the end of the selected color"
+" scheme, so its band colors cannot be previewed or edited here."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -21561,6 +22645,9 @@ msgstr ""
 msgid "This chart will be restored to the following version:"
 msgstr "Ka whakahokia tēnei tūtohi ki te putanga e whai ake nei:"
 
+msgid "This chart's cross-filtering scope doesn't include any other charts."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "This column holds the mapping instead of the default datetime column."
@@ -21577,6 +22664,15 @@ msgstr "Kāhore pea e hāngai tēnei tīwae ki te rārangi raraunga o nāianei"
 
 msgid "This column must contain date/time information."
 msgstr "Me whai tēnei tīwae i ngā mōhiohio rā/wā."
+
+msgid "This comparison time range is empty."
+msgstr ""
+
+msgid ""
+"This connection stores embedded guest credentials, which only apply with "
+"\"Impersonate logged in user\" turned on. Clear the embedded credentials "
+"before turning impersonation off."
+msgstr ""
 
 msgid ""
 "This control filters the whole chart based on the selected time range. "
@@ -21611,11 +22707,26 @@ msgid ""
 "annotation data."
 msgstr "Ka whakahaere tēnei mēnā me tuku iho rānei te āpure māeneene wā mai i te"
 
+msgid "This dashboard could not be loaded."
+msgstr ""
+
+#, python-format
+msgid "This dashboard could not be saved: %s"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
 #, fuzzy
 msgid "This dashboard does not exist"
 msgstr "Kāore tēnei papatohu i te noho"
+
+msgid "This dashboard does not exist."
+msgstr ""
+
+msgid ""
+"This dashboard had structural problems that were repaired on load. Saving"
+" will keep the repaired version."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -21627,6 +22738,27 @@ msgstr ""
 "He nui rawa ngā raraunga o tēnei papatohu hei tango ā-tuku tonu. Tonoa "
 "tētahi kaiwhakahaere kia whakahohe i ngā kaweake kei muri, kia whakahekea"
 " rānei ngā tepe rārangi o ōna tūtohi."
+
+msgid ""
+"This dashboard is a draft. The execution account must be an Admin or "
+"dashboard editor. Publish the dashboard when it is ready to share, or ask"
+" an administrator to add the execution account as a dashboard editor. If "
+"Run as is available, select an authorized account."
+msgstr ""
+
+msgid ""
+"This dashboard is a draft. The execution account must be an Admin or "
+"dashboard editor. Publish the dashboard when it is ready to share, or ask"
+" an administrator to identify the execution account and add it as a "
+"dashboard editor."
+msgstr ""
+
+#, python-format
+msgid ""
+"This dashboard is a draft. The schedule runs as \"%s\". Publish the "
+"dashboard when it is ready to share, or add \"%s\" as a dashboard editor."
+" Draft dashboards require an Admin or dashboard editor."
+msgstr ""
 
 msgid "This dashboard is managed externally, and can't be edited in Superset"
 msgstr ""
@@ -21665,10 +22797,22 @@ msgstr ""
 "Kei te reri tēnei papatohu hei tāmau. I roto i tō taupānga, tukua te id e"
 " whai ake nei ki te SDK:"
 
+msgid "This dashboard is too large or too deeply nested to be opened here."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "This dashboard only"
 msgstr "Ko tēnei papatohu anake"
+
+#, python-format
+msgid ""
+"This dashboard version can't be restored because its Dashboard v2 "
+"document can no longer be saved: %(reason)s%(detail)s"
+msgstr ""
+
+msgid "This dashboard was changed elsewhere"
+msgstr ""
 
 msgid "This dashboard was saved successfully."
 msgstr "I tiakina pai tēnei papatohu."
@@ -21804,9 +22948,17 @@ msgstr ""
 "Ka whakamahia tēnei āpure hei waitohu ahurei hei tāpiri i te ine ki ngā "
 "kauwhata. Ka whakamahia hoki hei ingoa-kē i te pātai SQL."
 
+msgid ""
+"This file is not a supported dashboard export. Re-export the dashboard "
+"from a compatible Superset version, then retry with the new ZIP file."
+msgstr ""
+
 #, fuzzy
 msgid "This filter already exist on the report"
 msgstr "Kāore e taea te noho kau te rārangi uara tātari"
+
+msgid "This filter has no target column configured"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -22040,17 +23192,17 @@ msgstr ""
 " rerekē ngā tapeke me ngā tapeke āpiti i mua. Tirohia ēnei, ā, whakaaetia"
 " tēnei pānui, tiakina rānei te tūtohi."
 
-# Machine-translated via backfill_po.py (claude-sonnet-5-5) [no refs]
-#, fuzzy, python-format
+#, python-format
 msgid ""
 "This report runs as %(username)s, who cannot access this %(kind)s. Choose"
-" a %(kind)s that user can access, or a different user to run the report "
-"as."
+" a %(kind)s that user can access, or ask an administrator to update the "
+"execution account's access."
 msgstr ""
-"Ka whakahaerehia tēnei pūrongo hei %(username)s, kāore e taea e ia te "
-"whakauru ki tēnei %(kind)s. Kōwhiria he %(kind)s e taea e taua "
-"kaiwhakamahi te whakauru, he kaiwhakamahi rerekē rānei hei whakahaere i "
-"te pūrongo."
+
+msgid ""
+"This saved Teams destination is unavailable. Ask your administrator to "
+"restore it or choose another destination."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -22060,6 +23212,12 @@ msgid ""
 msgstr ""
 "Nō mua i te hōputu ID-mema tēnei āhua tātari kua tiakina. Tautuhia "
 "anōtia, ā, kōwhiria anō ōna uara."
+
+msgid ""
+"This schedule runs with your permissions. You must be an Admin or an "
+"editor of this draft dashboard. Publish the dashboard when it is ready to"
+" share, or ask an administrator to give you dashboard editor access."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -22178,6 +23336,9 @@ msgstr ""
 "Whakamahia e tēnei ahua te hātepe marama. Ka whakaaturia ki te hātepe "
 "pōuri hei utu, nō reira kāore pea ōna tae e rite ki te hoahoa."
 
+msgid "This time range is empty. Choose an end time later than the start time."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -22226,6 +23387,23 @@ msgid "This was triggered by:"
 msgid_plural "This may be triggered by:"
 msgstr[0] "I whakaohongia tēnei e:"
 msgstr[1] "Ka taea pea te whakaohongia e:"
+
+msgid ""
+"This widget comes from an extension. The host page loads that extension "
+"from Superset as it renders; with guest tokens the deployment also needs "
+"EMBEDDED_EXTENSION_ASSETS_PUBLIC."
+msgstr ""
+
+msgid "This widget could not be saved for embedding"
+msgstr ""
+
+msgid ""
+"This widget has no properties yet. Add them on the JSON tab, and they "
+"become fields here."
+msgstr ""
+
+msgid "This widget uses an approved semantic view."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -22361,6 +23539,11 @@ msgid "Time comparison"
 msgstr "Whakatairite wā"
 
 msgid ""
+"Time comparison is not yet supported on semantic views. Remove the time "
+"shift and try again."
+msgstr ""
+
+msgid ""
 "Time delta in natural language\n"
 "                  (example:  24 hours, 7 days, 56 weeks, 365 days)"
 msgstr "Hōputu wā"
@@ -22439,8 +23622,18 @@ msgstr ""
 msgid "Time-series Period Pivot"
 msgstr "Hurihuri Wā Raupapa-wā"
 
+msgid ""
+"Time-series Period Pivot is not yet supported on semantic views. Use a "
+"Line or Bar chart."
+msgstr ""
+
 msgid "Time-series Table"
 msgstr "Ripanga Raupapa-wā"
+
+msgid ""
+"Time-series Table is not yet supported on semantic views. Use a Table "
+"chart with an explicit time dimension."
+msgstr ""
 
 #, fuzzy
 msgid "Timed Out"
@@ -22577,6 +23770,12 @@ msgid ""
 msgstr ""
 "He nui rawa ngā tirohanga i te tono kotahi: %(count)s kua whakaratoa, e "
 "%(limit)s te mōrahi e whakaaetia ana."
+
+msgid "Too short"
+msgstr ""
+
+msgid "Too short to show safely"
+msgstr ""
 
 #, fuzzy
 msgid "Tool Panel"
@@ -22723,6 +23922,9 @@ msgstr "Whakaoho ināianei"
 #, fuzzy
 msgid "True"
 msgstr "TŪR"
+
+msgid "Truncate"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, it, zh]
 #, fuzzy
@@ -23013,6 +24215,10 @@ msgstr ""
 "paparanga."
 
 #, python-format
+msgid "Unable to find such a country: [%(country)s]"
+msgstr ""
+
+#, python-format
 msgid "Unable to find such a holiday: [%(holiday)s]"
 msgstr "Kāore e taea te kimi i tētahi hararei pēnei: [%(holiday)s]"
 
@@ -23045,6 +24251,9 @@ msgid ""
 msgstr ""
 "Kāore e taea te whakamārama i te nekeneke wā: %(offset)s. Whakamahia he "
 "wā whanaunga pēnei i te \"1 month ago\"."
+
+msgid "Unable to load Teams destinations. Try reopening this dialog."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -23242,6 +24451,9 @@ msgstr "Wetekina mai i te papa hua"
 msgid "Unpin from top"
 msgstr "Wetekina mai i runga"
 
+msgid "Unpublish"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -23272,6 +24484,9 @@ msgstr "Momo whakahoki kore haumaru mō te taumahi %(func)s: %(value_type)s"
 #, python-format
 msgid "Unsafe template value for key %(key)s: %(value_type)s"
 msgstr "Uara tauira kore haumaru mō te kī %(key)s: %(value_type)s"
+
+msgid "Unsaved changes"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -23322,6 +24537,9 @@ msgstr "Uara tauira kāore e tautokona mō te kī %(key)s"
 msgid "Unsupported time grain: %(time_grain)s"
 msgstr "Māeneene wā kāore e tautokona: %(time_grain)s"
 
+msgid "Unsupported widget type:"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Untitled"
@@ -23355,6 +24573,10 @@ msgstr "Pātai kāore i taitarahia"
 msgid "Unverified"
 msgstr "Kāore i Tautuhia"
 
+#, python-format
+msgid "Up to %s"
+msgstr ""
+
 msgid "Update"
 msgstr "Whakahou"
 
@@ -23364,6 +24586,9 @@ msgstr "Tautuhi wā whakahou-aunoa"
 
 msgid "Update chart"
 msgstr "Whakahou kauwhata"
+
+msgid "Update saved widget"
+msgstr ""
 
 msgid "Updating chart was stopped"
 msgstr "I whakamutua te whakahou kauwhata"
@@ -23489,6 +24714,9 @@ msgstr "Whakamahia te whānuitanga o nāianei"
 msgid "Use date formatting even when metric value is not a timestamp"
 msgstr "Whakamahia hōputu rā ahakoa karekau te uara ine he waitohu"
 
+msgid "Use default"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -23532,6 +24760,9 @@ msgstr ""
 msgid "Use only a single value."
 msgstr "Whakamahia kotahi uara anake."
 
+msgid "Use scheme colors"
+msgstr ""
+
 msgid "Use the Advanced Analytics options below"
 msgstr "Whakamahia ngā kōwhiringa Tātaritanga Aromatawai i raro nei"
 
@@ -23554,6 +24785,14 @@ msgid ""
 msgstr ""
 "Ka whakamahia i roto hei tautuhi i te mono. Me tautuhi ki te ingoa kete "
 "mai i te package.json o te mono"
+
+msgid ""
+"Used only when a dashboard is viewed through an embedded guest token. "
+"Every embedded viewer of this connection queries as this one user, so it "
+"should be a dedicated account with the narrowest access those dashboards "
+"need. Logged-in users are unaffected and continue to authenticate "
+"individually via OAuth2."
+msgstr ""
 
 msgid ""
 "Used to summarize a set of data by grouping together multiple statistics "
@@ -23898,6 +25137,9 @@ msgstr "Kaitiro"
 msgid "Viewers"
 msgstr "Ngā kaitiro"
 
+msgid "Viewers cannot be added while the ENABLE_VIEWERS feature flag is disabled"
+msgstr ""
+
 msgid ""
 "Viewers is a list of subjects who can view the dashboard. If no viewers "
 "are defined, the dashboard is accessible to all users with appropriate "
@@ -23906,6 +25148,12 @@ msgstr ""
 "Ko ngā kaitiro he rārangi kaupapa ka taea te tiro i te papatohu. Ki te "
 "kore he kaitiro kua tautuhia, ka wātea te papatohu ki ngā kaiwhakamahi "
 "katoa whai whakaaetanga puna raraunga tika."
+
+msgid "Viewers sign in to Superset to see these widgets."
+msgstr ""
+
+msgid "Viewers sign in to Superset to see this semantic widget."
+msgstr ""
 
 msgid "Viewport"
 msgstr "Tirohanga"
@@ -24138,6 +25386,11 @@ msgstr ""
 #, fuzzy, python-format
 msgid "We can't seem to resolve the column \"%(column_name)s\"."
 msgstr "Kāore e taea e mātou te whakatau i te tīwhiri \"%(column_name)s\"."
+
+msgid ""
+"We couldn’t load the filters from this link, so you’re seeing the default"
+" view."
+msgstr ""
 
 #, python-format
 msgid "We have the following keys: %s"
@@ -24570,6 +25823,21 @@ msgstr "Kōwhiringa whīhau/wāhitauwehe"
 msgid "Why do I need to create a database?"
 msgstr "Kei te hiahia koe ki te tāpiri i tētahi pātengi raraunga hou?"
 
+msgid "Widget could not be created."
+msgstr ""
+
+msgid "Widget could not be deleted."
+msgstr ""
+
+msgid "Widget could not be updated."
+msgstr ""
+
+msgid "Widget saved for embedding"
+msgstr ""
+
+msgid "Widgets you place show up here, in the order they sit on the canvas."
+msgstr ""
+
 msgid "Width"
 msgstr "Whānui"
 
@@ -24599,6 +25867,9 @@ msgstr "Kapua Kupu"
 
 msgid "Word Rotation"
 msgstr "Hurihuri Kupu"
+
+msgid "Work Group"
+msgstr ""
 
 msgid "Working"
 msgstr "E Mahi Ana"
@@ -24763,6 +26034,16 @@ msgstr "Āe, tuhirua huringa"
 msgid "You are adding tags to %s %ss"
 msgstr "E tāpiri ana koe i ngā tohu ki %s %ss"
 
+msgid ""
+"You are already subscribed to this chart. Your existing report has been "
+"opened for editing."
+msgstr ""
+
+msgid ""
+"You are already subscribed to this dashboard. Your existing report has "
+"been opened for editing."
+msgstr ""
+
 #, fuzzy
 msgid "You are editing a query from the virtual dataset "
 msgstr "Kua tangohia 1 tīwae mai i te rārangi raraunga mariko"
@@ -24822,6 +26103,9 @@ msgstr ""
 "te tuhirua ka ngaro pea ētahi o ō mahi. Kei te tino hiahia koe ki te "
 "tuhirua?"
 
+msgid "You are not allowed to use SQL expressions in a widget."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "You are not an editor of this theme - Read Only"
@@ -24857,6 +26141,9 @@ msgid "You can also just click on the chart to apply cross-filter."
 msgstr ""
 "Ka taea hoki e koe te pāwhiri noa i te kauwhata hei whakahaeretia i te "
 "tātari-whiti."
+
+msgid "You can also select an authorized account in Run as."
+msgstr ""
 
 msgid ""
 "You can choose to display all charts that you have access to or only the "
@@ -24934,6 +26221,9 @@ msgstr ""
 msgid "You do not have access to the following tables: %s."
 msgstr "Kāore koe i whai wāhi ki ēnei ripanga: %s."
 
+msgid "You do not have access to this dashboard."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "You do not have permission to access this datasource"
@@ -24948,6 +26238,17 @@ msgstr "Karekau ō mōtika ki te whakatika i tēnei kauwhata"
 
 msgid "You do not have permission to edit this dashboard"
 msgstr "Karekau ō mōtika ki te whakatika i tēnei papatohu"
+
+msgid ""
+"You do not have permission to import this asset. Ask its owner or an "
+"administrator for the required access, then retry."
+msgstr ""
+
+msgid "You do not have permission to modify this semantic view."
+msgstr ""
+
+msgid "You do not have permission to open this page."
+msgstr ""
 
 #, fuzzy
 msgid "You do not have permission to perform this operation"
@@ -24987,6 +26288,9 @@ msgstr "Kāore koe i whai wāhi ki ngā paparanga tuhipoka"
 msgid "You don't have access to one or more of the referenced datasources."
 msgstr "Kāore ōu uru ki tētahi, ki ētahi rānei o ngā puna raraunga e tohuhia ana."
 
+msgid "You don't have access to the data this guest token would grant."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "You don't have access to this chart's data"
@@ -25017,6 +26321,9 @@ msgstr "Kāore koe i whai wāhi ki tēnei paparanga tohu-tikanga."
 #, fuzzy
 msgid "You don't have access to this semantic view."
 msgstr "Karekau ō urunga ki tēnei rārangi raraunga."
+
+msgid "You don't have access to this widget."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -25247,11 +26554,8 @@ msgstr ""
 "Kua hurihia e koe ngā rārangi raraunga. Kua puritia ngā whakahaere katoa "
 "me ngā raraunga (tīwae, ine) e hāngai ana ki tēnei rārangi raraunga hou."
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
-#, fuzzy
-msgid "Your account is activated. You can log in with your credentials."
-msgstr "Kua whakahohaia tō pūkete. Ka āhei koe ki te takiuru me ōu tohu."
+msgid "Your account is activated. You can sign in with your credentials."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -25292,6 +26596,10 @@ msgstr ""
 "tauira, wehea ki ētahi papatohu maha) me whakanui rānei i te tautuhinga "
 "whirihora SUPERSET_DASHBOARD_POSITION_DATA_LIMIT."
 
+#, python-format
+msgid "Your display control changes were not saved: %s"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -25327,6 +26635,10 @@ msgstr "Kāore i taea te whakaoti te kaweake o \"%(title)s\"."
 #, fuzzy, python-format
 msgid "Your export of \"%(title)s\" is ready."
 msgstr "Kua rite te kaweake o \"%(title)s\"."
+
+#, python-format
+msgid "Your filter changes were not saved: %s"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -25397,6 +26709,9 @@ msgstr "kī z-a"
 
 msgid "ZIP file contains multiple file types"
 msgstr "Kei te kōnae ZIP he momo kōnae maha"
+
+msgid "ZIP file contains no data files"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -25660,9 +26975,6 @@ msgstr "waehere ISO 3166-1 alpha-3 (cca3)"
 msgid "code International Olympic Committee (cioc)"
 msgstr "waehere International Olympic Committee (cioc)"
 
-msgid "color scheme for comparison"
-msgstr "kaupapa tae mō te whakatairite"
-
 msgid "color type"
 msgstr "momo tae"
 
@@ -25688,6 +27000,9 @@ msgstr "hanga"
 
 msgid "create a new chart"
 msgstr "hanga kauwhata hou"
+
+msgid "create a semantic view"
+msgstr ""
 
 msgid "create dataset from SQL query"
 msgstr "hanga rārangi raraunga mai i te pātai SQL"
@@ -25722,6 +27037,10 @@ msgstr "Hononga Pātengi Raraunga"
 
 msgid "database"
 msgstr "pātengi raraunga"
+
+#, python-format
+msgid "database \"%(name)s\" (%(file)s)"
+msgstr ""
 
 #, fuzzy
 msgid "databases"
@@ -25834,8 +27153,17 @@ msgstr "hei tauira ********"
 msgid "e.g. 127.0.0.1"
 msgstr "hei tauira 127.0.0.1"
 
+msgid "e.g. 1433"
+msgstr ""
+
 msgid "e.g. 5432"
 msgstr "hei tauira 5432"
+
+msgid "e.g. 8082 (8888 for the router)"
+msgstr ""
+
+msgid "e.g. AKIAIOSFODNN7EXAMPLE"
+msgstr ""
 
 msgid "e.g. AccountAdmin"
 msgstr "hei tauira AccountAdmin"
@@ -25849,14 +27177,26 @@ msgstr "hei tauira compute_wh"
 msgid "e.g. default"
 msgstr "hei tauira default"
 
+msgid "e.g. embedded_viewer"
+msgstr ""
+
 msgid "e.g. hive_metastore"
 msgstr "hei tauira hive_metastore"
 
 msgid "e.g. param1=value1&param2=value2"
 msgstr "hei tauira param1=value1&param2=value2"
 
+msgid "e.g. primary"
+msgstr ""
+
+msgid "e.g. s3://my-bucket/athena-results/"
+msgstr ""
+
 msgid "e.g. sql/protocolv1/o/12345"
 msgstr "hei tauira sql/protocolv1/o/12345"
+
+msgid "e.g. us-east-1"
+msgstr ""
 
 msgid "e.g. world_population"
 msgstr "hei tauira world_population"
@@ -26044,6 +27384,12 @@ msgstr "He teka"
 
 #, python-format
 msgid ""
+"is linked to %s charts and %s dashboards. Are you sure you want to "
+"continue? Deleting the dataset will break those objects."
+msgstr ""
+
+#, python-format
+msgid ""
 "is linked to %s charts that appear on %s dashboards and users have %s SQL"
 " Lab tabs using this database open. Are you sure you want to continue? "
 "Deleting the database will break those objects."
@@ -26052,15 +27398,6 @@ msgstr ""
 "ripa SQL Lab a ngā kaiwhakamahi e whakamahi ana i tēnei pātengi raraunga "
 "e tuwhera ana. Kei te tino hiahia koe ki te haere tonu? Mā te muku i te "
 "pātengi raraunga ka pakaru aua ahanoa."
-
-#, python-format
-msgid ""
-"is linked to %s charts that appear on %s dashboards. Are you sure you "
-"want to continue? Deleting the dataset will break those objects."
-msgstr ""
-"kei te hono ki ngā kauwhata %s e puta ana i ngā papatohu %s. Kei te tino "
-"hiahia koe ki te haere tonu? Mā te muku i te rārangi raraunga ka pakaru "
-"aua ahanoa."
 
 msgid "is not"
 msgstr "ehara"
@@ -26524,6 +27861,9 @@ msgstr "ngā tuhinga tūtohi Handlebars"
 msgid "theme"
 msgstr "Wā"
 
+msgid "this dashboard is unavailable or you no longer have access."
+msgstr ""
+
 #, fuzzy
 msgid "timestamp"
 msgstr "Whakaatu Waitohu"
@@ -26615,6 +27955,9 @@ msgstr "y: ka whakawhānuitia ngā uara i roto i ia rārangi"
 
 msgid "year"
 msgstr "tau"
+
+msgid "you do not have permission to edit this dashboard."
+msgstr ""
 
 #. do-not-translate
 msgid "your-project-1234-a1"
